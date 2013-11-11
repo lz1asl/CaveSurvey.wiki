@@ -8,3 +8,4 @@ Max supported version 4.3 (current phone I have;) )
 - Using the SQLLite database with ORMLite
 - Apache POI for the Excel export
 - Maven build available for later CI integration
+- IntellijIDEA community version for development
