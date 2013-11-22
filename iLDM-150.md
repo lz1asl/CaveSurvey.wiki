@@ -13,10 +13,13 @@ Sending a message:
 
 Handle response:
 - Thread to retry reading in a byte buffer
-- Messages are 24b long?
+- Messages are 25b long?
 - Starting "-43" bytes are removed
-- 24th byte should be 13 (data validation) 
+- 25th byte should be 13 (data validation) 
 - Valid packet is extracted
+- bytes:
+  - byte 4: error code
+  - byte 7: measure unit, index for " ", "m", "in", "in+", "ft", "ft&in"
 
 MeterMode Commands:
 - 0 = Single
