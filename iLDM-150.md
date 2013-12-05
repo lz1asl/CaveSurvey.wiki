@@ -1,6 +1,8 @@
 iLDM Bluetooth Protocol
 -----------------------
 
+Note, only a subset of the protocol will be used for this project.
+
 Establish connection:
 - Discover the device
 - Cancel the discovery
@@ -13,14 +15,25 @@ Sending a message:
 
 Handle response:
 - Thread to retry reading in a byte buffer
-- Messages are 25b long?
+- Messages are 25b long
 - Starting "-43" bytes are removed
-- 25th byte should be 13 (data validation) 
 - Valid packet is extracted
 - bytes:
+  - byte 0:
   - byte 4: error code
+  - byte 5: recording mode - 1) measuring from the top of the devise, 2) measuring from the bottom 
   - byte 7: measure unit, index for " ", "m", "in", "in+", "ft", "ft&in"
-
+  - 4 measures, each encoded in 4 bytes:
+                           int measure = (0xFF000000 & buffer[(8 + j * 4)] << 24
+                            | 0xFF0000 & buffer[(9 + j * 4)] << 16
+                            | 0xFF00 & buffer[(10 + j * 4)] << 8
+                            | 0xFF & buffer[(11 + j * 4)]);
+       where:
+      - missing values are encoded as large negative values, e.g. -26843545
+      - 10.1' angle is represented as "101"
+      - 2.43m distance is represented as "2430"
+      - depending of the mode the places of the measures may vary
+   - byte 25: should be 13 (data validation) 
 MeterMode Commands:
 - 0 = Single
 - 1 = Continuous
