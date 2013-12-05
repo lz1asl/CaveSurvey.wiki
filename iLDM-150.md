@@ -21,7 +21,9 @@ Handle response:
 - bytes:
   - byte 0:
   - byte 4: error code
-  - byte 5: recording mode - 1) measuring from the top of the devise, 2) measuring from the bottom 
+  - byte 5: recording mode:
+    - 1 measuring distance only
+    - 8 measuring angle only 
   - byte 7: measure unit, index for " ", "m", "in", "in+", "ft", "ft&in"
   - 4 measures, each encoded in 4 bytes:
                            int measure = (0xFF000000 & buffer[(8 + j * 4)] << 24
