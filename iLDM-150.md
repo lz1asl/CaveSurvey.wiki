@@ -36,6 +36,7 @@ Handle response:
       - 2.43m distance is represented as "2430"
       - depending of the mode the places of the measures may vary
    - byte 25: should be 13 (data validation) 
+
 MeterMode Commands:
 - 0 = Single
 - 1 = Continuous
