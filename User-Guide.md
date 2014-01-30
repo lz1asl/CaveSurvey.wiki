@@ -48,7 +48,7 @@ See below also drawing, taking photo and GPS coordinates.
 Don't forget to save the station once you are done.
 
 
-![Picture](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point.png)   ![Picture](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point2.png)
+![Picture](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point.png) - ![Picture](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point2.png)
 
 
 MAP
