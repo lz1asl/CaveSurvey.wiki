@@ -1,0 +1,93 @@
+Introduction
+============
+
+CaveSurvey helps you collect surveying data underground in several ways. First, you work directly with the current sheet all the tame - no need to enter the values back in Excel when you go home. This gives you also the ability to do some in-place checks and edit mistakes. And second, it tries to automate the measures collection when compatible hardware is present.
+
+
+Supported Hardware
+==================
+
+To use the basic functionalities you will need Android smartphone or tablet with version higher or equal to 2.1 (tested up to 4.0.3). Devices build-in compass can be used if present. In best case it should be rugged and waterproof with reasonable battery life.
+CEM iLDM-150 laser distance meter is proved to work with devices having SPP Bluetooth profile.
+
+
+Projects
+========
+
+Projects are the way to separate work on different caves. Use meaningful name avoiding special characters. During project creation some settings are specified that cannot be changed later (yet):
+ - Measure units. In case you enter values manually you may choose between degrees and grads (depending on your devices) for azimuth and inclination; distance is measured in meters.
+ - Measure input type. Here you specify witch sensors you can use. Distance and inclination can be read from Bluetooth; azimuth can be read from the build-in compass.
+ 
+ 
+SCREEN HERE
+
+
+Measures table
+==============
+
+This is summary of the measures you have entered. You can tap on a row to see details. Note the stations notation A0->A1->A2 etc. Note also the marker of the current leg and the gallery colors. All measures in a gallery have separate prefix (A, B, C ...) and color to be easily distinguished. New legs are added after the last existing leg in the same gallery. New galleries start from the currently selected leg (e.g. A10->B1).
+
+
+SCREEN HERE
+
+Measure station
+===============
+
+Entering values from measure a station is on separate screen. You can add length to the next measure point, azimuth, inclination, up/down/left/right values. All these support numeric input and have some validations (like no azimuth like 365' for degrees).
+
+When available and enabled in the project configuration you can read the build-in compass. Just tap twice on the field and a pop-up will appear. Now point to the target and hold still. You have 3 seconds, then the current value is read and populated in the cell. You can use the laser pointer to aim better but have in mind it can introduce magnetic interference.
+
+When paired(see Bluetooth paragraph below) and enabled in project configuration you can read measures from the laser distance meter. Communication with the device is triggered right after you select a field (distance/left/right/up/down only). Just trigger measure with the distance meter (currently you have to measure twice because of the current protocol implementation but this should be fixed soon) and the value will be populated in the selected cell. Currently device should be configured to use meters. When the device is in angle mode and inclination cell is active measures should be continuously populated in real time. Trigger measure with the distance meter to fix the value.
+
+Free text note can be added for each station.
+
+For consistency only the last measure station can be deleted.
+
+See below also drawing, taking photo and GPS coordinates.
+
+Don't forget to save the station once you are done.
+
+
+
+SCREEN HERE
+
+
+MAP
+===
+
+Simple 2D horizontal projection is available underground. Only the measure stations and left/right distances are visualized. Same station names and gallery colors are used. The main function of the map is to be able to get feeling of the proportions and relative location of the galleries making possible to catch big errors on place.
+
+
+SCREEN HERE
+
+
+GPS
+===
+
+GPS location can be added to each station. The main idea is to geo-reference any cave entrances thus this will not work underground. Coordinates will be WGS84 decimal degrees. You can also add one extra leg (save text note you have done so) to reach place with better sky visibility.
+
+
+SCREEN_HERE
+
+Photos
+======
+
+CaveSurvey allows you to take pictures of what you see underground. Pictures will be saved on the SD card under your projects folder named by the current measure station and exported in the Android Gallery.
+
+
+Drawings
+========
+
+If you don't have paper by hand you should be able to do a quick sketch of a gallery, profile, etc. Drawings can be associated with a measure station or annotated over the current map. We are not rich in features but allow you to draw curves with different color, style and thickness and fill polygons with color. You are also allowed to undo something before you save. For something quick with muddy fingers should be fine.
+
+SCREEN HERE
+
+
+Info/Export
+===========
+
+This is short screen with some statistical information of what you currently have. Number of legs, total length etc. Here you can trigger .xls Excel export of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
+
+SCREEN HERE
+ 
+ 
