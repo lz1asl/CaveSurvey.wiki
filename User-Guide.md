@@ -18,7 +18,7 @@ Projects are the way to separate work on different caves. Use meaningful name av
  - Measure units. In case you enter values manually you may choose between degrees and grads (depending on your devices) for azimuth and inclination; distance is measured in meters.
  - Measure input type. Here you specify witch sensors you can use. Distance and inclination can be read from Bluetooth; azimuth can be read from the build-in compass.
  
- 
+ ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewProject.png)
 SCREEN HERE
 
 
@@ -28,7 +28,7 @@ Measures table
 This is summary of the measures you have entered. You can tap on a row to see details. Note the stations notation A0->A1->A2 etc. Note also the marker of the current leg and the gallery colors. All measures in a gallery have separate prefix (A, B, C ...) and color to be easily distinguished. New legs are added after the last existing leg in the same gallery. New galleries start from the currently selected leg (e.g. A10->B1).
 
 
-SCREEN HERE
+![Table](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table.png)
 
 Measure station
 ===============
@@ -79,7 +79,7 @@ Drawings
 
 If you don't have paper by hand you should be able to do a quick sketch of a gallery, profile, etc. Drawings can be associated with a measure station or annotated over the current map. We are not rich in features but allow you to draw curves with different color, style and thickness and fill polygons with color. You are also allowed to undo something before you save. For something quick with muddy fingers should be fine.
 
-SCREEN HERE
+![AnotatedMap](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AnnotateMap.png)
 
 
 Info/Export
@@ -87,6 +87,6 @@ Info/Export
 
 "Project Info" is and information screen with some statistical information of what you currently have for the particular project. Number of legs, total length etc. Here you can trigger .xls Excel export of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
 
-SCREEN HERE
+ ![Project Info](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Info.png)
  
  
