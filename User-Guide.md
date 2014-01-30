@@ -1,7 +1,7 @@
 Introduction
 ============
 
-CaveSurvey helps you collect surveying data underground in several ways. First, you work directly with the current sheet all the tame - no need to enter the values back in Excel when you go home. This gives you also the ability to do some in-place checks and edit mistakes. And second, it tries to automate the measures collection when compatible hardware is present.
+CaveSurvey helps you collect surveying data underground in several ways. First, you work directly with the current sheet all the time - no need to enter the values back in Excel when you go home. This gives you also the ability to do some in-place checks and edit mistakes. And second, it tries to automate the measures collection when compatible hardware is present.
 
 
 Supported Hardware
