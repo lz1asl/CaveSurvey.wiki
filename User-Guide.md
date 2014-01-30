@@ -48,8 +48,7 @@ See below also drawing, taking photo and GPS coordinates.
 Don't forget to save the station once you are done.
 
 
-
-SCREEN HERE
+![Picture](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point.png)   ![Picture](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point2.png)
 
 
 MAP
@@ -57,8 +56,7 @@ MAP
 
 Simple 2D horizontal projection is available underground. Only the measure stations and left/right distances are visualized. Same station names and gallery colors are used. The main function of the map is to be able to get feeling of the proportions and relative location of the galleries making possible to catch big errors on place.
 
-
-SCREEN HERE
+![Map](https://github.com/lz1asl/CaveSurvey/raw/master/doc/screens/Map.png)
 
 
 GPS
@@ -67,7 +65,8 @@ GPS
 GPS location can be added to each station. The main idea is to geo-reference any cave entrances thus this will not work underground. Coordinates will be WGS84 decimal degrees. You can also add one extra leg (save text note you have done so) to reach place with better sky visibility.
 
 
-SCREEN_HERE
+
+![GPS Location](https://github.com/lz1asl/CaveSurvey/raw/master/doc/screens/gps.png)
 
 Photos
 ======
