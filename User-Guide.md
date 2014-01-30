@@ -7,7 +7,7 @@ CaveSurvey helps you collect surveying data underground in several ways. First, 
 Supported Hardware
 ==================
 
-To use the basic functionalities you will need Android smartphone or tablet with version higher or equal to 2.1 (tested up to 4.4.2). Devices build-in compass can be used if present. In best case it should be rugged and waterproof with reasonable battery life.
+To use the basic functionalities you will need Android smartphone or tablet with version higher or equal to 2.1 (tested up to 4.4.2). Device's build-in compass can be used if present. In best case it should be rugged and waterproof with reasonable battery life.
 CEM iLDM-150 laser distance meter is proved to work with devices having SPP Bluetooth profile.
 
 
