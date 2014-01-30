@@ -35,7 +35,7 @@ Measure station
 
 Entering values from measure a station is on separate screen. You can add length to the next measure point, azimuth, inclination, up/down/left/right values. All these support numeric input and have some validations (like no azimuth like 365' for degrees).
 
-When available and enabled in the project configuration you can read the build-in compass. Just tap twice on the field and a pop-up will appear. Now point to the target and hold still. You have 3 seconds, then the current value is read and populated in the cell. You can use the laser pointer to aim better but have in mind it can introduce magnetic interference.
+When available and enabled in the project configuration you can read the compass or inclination with the build-in sensors. Just tap twice on the field and a pop-up will appear. Now point to the target and hold still. You have 3 seconds, then the current value is read and populated in the cell. You can use the laser pointer to aim better but have in mind it will introduce magnetic interference and will lead to undesired mistake in measurement.
 
 When paired(see Bluetooth paragraph below) and enabled in project configuration you can read measures from the laser distance meter. Communication with the device is triggered right after you select a field (distance/left/right/up/down only). Just trigger measure with the distance meter (currently you have to measure twice because of the current protocol implementation but this should be fixed soon) and the value will be populated in the selected cell. Currently device should be configured to use meters. When the device is in angle mode and inclination cell is active measures should be continuously populated in real time. Trigger measure with the distance meter to fix the value.
 
@@ -86,7 +86,7 @@ SCREEN HERE
 Info/Export
 ===========
 
-This is short screen with some statistical information of what you currently have. Number of legs, total length etc. Here you can trigger .xls Excel export of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
+"Project Info" is and information screen with some statistical information of what you currently have for the particular project. Number of legs, total length etc. Here you can trigger .xls Excel export of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
 
 SCREEN HERE
  
