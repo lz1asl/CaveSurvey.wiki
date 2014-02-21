@@ -20,10 +20,10 @@ Handle response:
 - Valid packet is extracted
 - bytes:
   - byte 0:
-  - byte 4: error code
-  - byte 5: recording mode:
-    - 1 measuring distance only
-    - 8 measuring angle only 
+  - byte 5: error code
+  - byte 6: recording mode:
+    - 1 from top of the device
+    - 2 from bottom of the device
   - byte 7: measure unit, index for " ", "m", "in", "in+", "ft", "ft&in"
   - 4 measures, each encoded in 4 bytes:
                            int measure = (0xFF000000 & buffer[(8 + j * 4)] << 24
