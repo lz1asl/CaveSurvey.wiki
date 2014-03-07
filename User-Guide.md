@@ -21,11 +21,12 @@ Projects are the way to separate work on different caves. Use meaningful name av
  ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewProject.png)
 SCREEN HERE
 
+On the first screen with the list of projects the current language can be selected. There is also a screen to get information about the build-in sensors.
 
 Measures table
 ==============
 
-This is summary of the measures you have entered. You can tap on a row to see details. Note the stations notation A0->A1->A2 etc. Note also the marker of the current leg and the gallery colors. All measures in a gallery have separate prefix (A, B, C ...) and color to be easily distinguished. New legs are added after the last existing leg in the same gallery. New galleries start from the currently selected leg (e.g. A10->B1).
+This is summary of the measures you have entered. You can tap on a row to see details. Note the stations notation A0->A1->A2 etc. Note also the marker of the current leg and the gallery colors. All measures in a gallery have separate prefix (A, B, C ...) and color to be easily distinguished. New legs are added after the last existing leg in the same gallery. New galleries start from the currently selected leg (e.g. A10->B1). Short letter codes stand for different types of information for the station.
 
 
 ![Table](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table.png)
@@ -43,7 +44,7 @@ Free text note can be added for each station.
 
 For consistency only the last measure station can be deleted.
 
-See below also drawing, taking photo and GPS coordinates.
+See below also drawing, taking photo, vectors and GPS coordinates.
 
 Don't forget to save the station once you are done.
 
@@ -81,6 +82,11 @@ If you don't have paper by hand you should be able to do a quick sketch of a gal
 
 ![AnotatedMap](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AnnotateMap.png)
 
+
+Vectors
+=======
+
+The idea here is to be able to associate any measure vectors to measure station. They are set of distance, azimuth and inclination that can be managed separately from the main line to aid the precision. Displayed differently on the map and exported together with the other measures. 
 
 Info/Export
 ===========
