@@ -10,3 +10,8 @@ $PTNLA,HV,1.60,M,356.2,D,8.59,D,1.62,M*41
 $PTNLA,HV,1.62,M,351.5,D,8.45,D,1.64,M*48
 ~~~
 See https://www.trimble.com/mappingGIS/laserace1000.aspx, http://www.hhhh.org/wiml/proj/nmeaxor.html
+
+Bluetooth is com based and passive, messages are broadcasted to paired devices.
+---------------
+
+Seem to be very accurate measuring device, even in environment with magnetic noise. Each shot gives all 3 distance/angle/declination measures.
