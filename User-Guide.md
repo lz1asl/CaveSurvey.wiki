@@ -23,15 +23,21 @@ Projects are the way to separate work on different caves. Use meaningful name av
  ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewProject.png)
 SCREEN HERE
 
-On the first screen with the list of projects the current language can be selected. There is also a screen to get information about the build-in sensors.
+On the first screen with the list of projects the current language can be selected. There is also a screen to get information about the build-in sensors. Here you can access the Bluetooth devices screen. You have to pair and select device before it can be used to read any measures.
 
 Measures table
 ==============
 
-This is summary of the measures you have entered. You can tap on a row to see details. Note the stations notation A0->A1->A2 etc. Note also the marker of the current leg and the gallery colors. All measures in a gallery have separate prefix (A, B, C ...) and color to be easily distinguished. New legs are added after the last existing leg in the same gallery. New galleries start from the currently selected leg (e.g. A10->B1). Short letter codes stand for different types of information for the station.
-
+This is summary of the measures you have entered. You can tap on a row to see details. Note the stations notation A0->A1->A2 etc. Note also the marker of the current leg and the gallery colors. All measures in a gallery have separate prefix (A, B, C ...) and color to be easily distinguished. 
+Short letter codes stand for different extra types of information available for the station (e.g. photos, drawings, notes, vectors, gps locations ...).
 
 ![Table](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table.png)
+
+For the currently selected leg:
+- New legs are added after the last existing leg in the same gallery.
+- New galleries start from the currently selected leg (e.g. A10->B1) but are not supported for the first leg.
+- New middle points are placed on the current leg.
+
 
 Measure station
 ===============
@@ -59,7 +65,8 @@ Don't forget to save the station once you are done.
 MAP
 ===
 
-Simple 2D horizontal projection is available underground. Only the measure stations and left/right distances are visualized. Same station names and gallery colors are used. The main function of the map is to be able to get feeling of the proportions and relative location of the galleries making possible to catch big errors on place.
+Simple 2D horizontal projection is available underground. Because of the 2D only the measure stations, middle points, left/right measures and vectors are visualized. Same station names and gallery colors are used as in the main table. The main function of the map is to be able to get feeling of the proportions and relative location of the galleries making possible to catch big errors on place, note map has not fixed scale.
+Map can be zoomed and translated. Drawing over current map view can be started at any time.
 
 ![Map](https://github.com/lz1asl/CaveSurvey/raw/master/doc/screens/Map.png)
 
@@ -67,7 +74,7 @@ Simple 2D horizontal projection is available underground. Only the measure stati
 GPS
 ===
 
-GPS location can be added to each station. The main idea is to geo-reference any cave entrances thus this will not work underground. Coordinates will be WGS84 decimal degrees. You can also add one extra leg (save text note you have done so) to reach place with better sky visibility.
+GPS location can be added to each station. The main idea is to geo-reference any cave entrances thus this will work only entering/exiting a cave. Coordinates will be WGS84 decimal degrees. You can also add one extra leg (save text note you have done so) to reach place with better sky visibility.
 
 
 
@@ -95,13 +102,13 @@ The idea here is to be able to associate any measure vectors to measure station.
 Middle Points
 =============
 
-Allows up/down/right/left measures to be entered (manually or from Bluetooth) at specified length on the current leg. 
+Allows up/down/right/left measures to be entered (manually or from Bluetooth) at specified length on the current leg. Allow better profile of the gallery to be created for given leg.
 
 
 Info/Export
 ===========
 
-"Project Info" is and information screen with some statistical information of what you currently have for the particular project. Number of legs, total length etc. Here you can trigger .xls Excel export of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
+"Project Info" is and information screen with some statistical information of what you currently have for the particular project. Number of legs, total raw length etc. Here you can trigger .xls Excel export of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
 
  ![Project Info](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Info.png)
  
