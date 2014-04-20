@@ -9,6 +9,8 @@ Supported Hardware
 
 To use the basic functionalities you will need Android smartphone or tablet with version higher or equal to 2.1 (tested up to 4.4.2). Device's build-in compass can be used if present. In best case it should be rugged and waterproof with reasonable battery life.
 CEM iLDM-150 laser distance meter is proved to work with devices having SPP Bluetooth profile.
+Tribmle LaserAce 1000 NMEA format over SPP Bluetooth is also supported.
+In order to use any of the above Bluetooth devices you have to first select the current one from "Bluetooth Devices" (menu in Projects screen).
 
 
 Projects
@@ -38,7 +40,9 @@ Entering values from measure a station is on separate screen. You can add length
 
 When available and enabled in the project configuration you can read the compass or inclination with the build-in sensors. Just tap twice on the field and a pop-up will appear. Now point to the target and hold still. You have 3 seconds, then the current value is read and populated in the cell. You can use the laser pointer to aim better but have in mind it will introduce magnetic interference and will lead to undesired mistake in measurement.
 
-When paired(see Bluetooth paragraph below) and enabled in project configuration you can read measures from the laser distance meter. Communication with the device is triggered right after you select a field (distance/left/right/up/down only). Just trigger measure with the distance meter (currently you have to measure twice because of the current protocol implementation but this should be fixed soon) and the value will be populated in the selected cell. Currently device should be configured to use meters. When the device is in angle mode and inclination cell is active measures should be continuously populated in real time. Trigger measure with the distance meter to fix the value.
+When paired(see Bluetooth paragraph below) and enabled in project configuration you can read measures from the laser distance meter. Communication with the device is triggered right after you select a field (distance/left/right/up/down only). Just trigger measure with the distance meter (currently you have to measure twice because of the current protocol implementation but this should be fixed soon) and the value will be populated in the selected cell. Currently device should be configured to use meters. 
+- For CEM iLDM when the device is in angle mode and inclination cell is active measures should be continuously populated in real time. Trigger measure with the distance meter to fix the value.
+- For Trimble LaserAce all 3 distance/angle/inclination should be populated with single shot. Currently only distance for up/down/left/right, assuming they are measured in the right direction.
 
 Free text note can be added for each station.
 
@@ -86,7 +90,13 @@ If you don't have paper by hand you should be able to do a quick sketch of a gal
 Vectors
 =======
 
-The idea here is to be able to associate any measure vectors to measure station. They are set of distance, azimuth and inclination that can be managed separately from the main line to aid the precision. Displayed differently on the map and exported together with the other measures. 
+The idea here is to be able to associate any measure vectors to measure station. They are set of distance, azimuth and inclination that can be managed separately from the main line to aid the precision. Displayed differently on the map and exported together with the other measures. Values can be entered manually or with Bluetooth device.
+
+Middle Points
+=============
+
+Allows up/down/right/left measures to be entered (manually or from Bluetooth) at specified length on the current leg. 
+
 
 Info/Export
 ===========
