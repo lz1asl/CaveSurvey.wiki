@@ -18,10 +18,9 @@ Projects
 
 Projects are the way to separate work on different caves. Use meaningful name avoiding special characters. During project creation some settings are specified that cannot be changed later (yet):
  - Measure units. In case you enter values manually you may choose between degrees and grads (depending on your devices) for azimuth and inclination; distance is measured in meters.
- - Measure input type. Here you specify witch sensors you can use. Distance and inclination can be read from Bluetooth; azimuth can be read from the build-in compass.
+ - Measure input type. Here you specify witch sensors you can use. Distance, azimuth(LaserAce only) and inclination can be read from Bluetooth; azimuth can be read from the build-in compass.
  
  ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewProject.png)
-SCREEN HERE
 
 Old projects can be deleted by long pressing their name after confirmation.
 
@@ -33,7 +32,7 @@ Measures table
 This is summary of the measures you have entered. You can tap on a row to see details. Note the stations notation A0->A1->A2 etc. Note also the marker of the current leg and the gallery colors. All measures in a gallery have separate prefix (A, B, C ...) and color to be easily distinguished. 
 Short letter codes stand for different extra types of information available for the station (e.g. photos, drawings, notes, vectors, gps locations ...).
 
-![Table](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table.png)
+![Table](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table.png) = ![Table2](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table2.png)
 
 For the currently selected leg:
 - New legs are added after the last existing leg in the same gallery.
