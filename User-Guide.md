@@ -23,6 +23,8 @@ Projects are the way to separate work on different caves. Use meaningful name av
  ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewProject.png)
 SCREEN HERE
 
+Old projects can be deleted by long pressing their name after confirmation.
+
 On the first screen with the list of projects the current language can be selected. There is also a screen to get information about the build-in sensors. Here you can access the Bluetooth devices screen. You have to pair and select device before it can be used to read any measures.
 
 Measures table
@@ -97,7 +99,7 @@ If you don't have paper by hand you should be able to do a quick sketch of a gal
 Vectors
 =======
 
-The idea here is to be able to associate any measure vectors to measure station. They are set of distance, azimuth and inclination that can be managed separately from the main line to aid the precision. Displayed differently on the map and exported together with the other measures. Values can be entered manually or with Bluetooth device.
+The idea here is to be able to associate any measure vectors to measure station. They are set of distance, azimuth and inclination that can be managed separately from the main line to aid the precision. Displayed differently on the map and exported together with the other measures. Values can be entered manually or with Bluetooth device. Vectors can be deleted after long pressing on a vector and confirmation.
 
 Middle Points
 =============
