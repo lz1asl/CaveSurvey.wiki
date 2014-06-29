@@ -109,7 +109,7 @@ Allows up/down/right/left measures to be entered (manually or from Bluetooth) at
 Info/Export
 ===========
 
-"Project Info" is and information screen with some statistical information of what you currently have for the particular project. Number of legs, total raw length etc. Here you can trigger .xls Excel export of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
+"Project Info" is and information screen with some statistical information of what you currently have for the particular project. Number of legs, total raw length etc. Here you can trigger .xls Excel export (See [[Data Export]]) of your measures. There is shortcut to open the project folder on the SD card with the associated file manager. There you should find the .xls, photos and drawings for the project. This folder is all you need to draw your map when you go home.
 
  ![Project Info](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Info.png)
  
