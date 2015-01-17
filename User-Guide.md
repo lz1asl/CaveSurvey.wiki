@@ -68,6 +68,7 @@ MAP
 ===
 
 Simple 2D plan/section map is available underground. Because of the 2D only the measure stations, middle points, left/right measures and vectors are visualized. Same station names and gallery colors are used as in the main table. The main function of the map is to be able to get feeling of the proportions and relative location of the galleries making possible to catch big errors on place, note map has not fixed scale.
+Grid steps are equal to the map scale (in meters). Plan/Section toggle is available.
 Map can be zoomed and translated. Drawing over current map view can be started at any time.
 
 ![Map](https://github.com/lz1asl/CaveSurvey/raw/master/doc/screens/Map.png)
