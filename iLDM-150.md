@@ -55,7 +55,3 @@ MeterMode Commands:
 - 14 = AutoThreeTriangle1
 - 15 = AutoThreeTriangle2
 
-
-Can keep device on by sending 1 times/minute (thanks to Steffen Sperling) :
-                  byte[] bout = new byte[25] {(byte) 213, (byte) 239 // or other
-                  ,(byte) 225, (byte) 130}
