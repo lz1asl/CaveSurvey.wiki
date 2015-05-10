@@ -3,7 +3,7 @@ Introduction
 
 CaveSurvey helps you collect surveying data underground in several ways. First, you work directly with the current sheet all the time - no need to enter the values back in Excel when you go home. This gives you also the ability to do some in-place checks and edit mistakes. And second, it tries to automate the measures collection when compatible hardware is present.
 
-Demo video available [here](https://vimeo.com/115570548) and a presentation [here] (https://prezi.com/4p4hlp_gylrm/cavesurvey/).
+Demo video available [here](https://vimeo.com/115570548) and a presentation [here] (https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png).
 
 Supported Hardware
 ==================
