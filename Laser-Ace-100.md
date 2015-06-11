@@ -1,4 +1,4 @@
-Protocol is text NMEA, each message may contain distance, angle and inclination.
+Protocol is plain text NMEA, each message may contain distance, angle and inclination.
 
 Example:
 ~~~
@@ -14,4 +14,4 @@ See https://www.trimble.com/mappingGIS/laserace1000.aspx, http://www.hhhh.org/wi
 Bluetooth is com based and passive, messages are broadcasted to paired devices.
 
 
-Seem to be very accurate measuring device, even in environment with magnetic noise. Each shot gives all 3 distance/angle/declination measures.
+Seem to be very accurate measuring device, even in environment with magnetic noise. Each shot gives all 3 distance/angle/declination measurements.
