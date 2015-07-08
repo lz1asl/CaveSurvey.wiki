@@ -55,3 +55,5 @@ MeterMode Commands:
 - 14 = AutoThreeTriangle1
 - 15 = AutoThreeTriangle2
 
+
+To use with CaveSurvey configure to work in meters
