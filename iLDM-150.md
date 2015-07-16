@@ -57,3 +57,5 @@ MeterMode Commands:
 
 
 To use with CaveSurvey configure to work in meters
+
+CEM have specified precision of 1.5mm for the distance and 0.5' from the clinometer.
