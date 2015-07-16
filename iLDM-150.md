@@ -58,4 +58,4 @@ MeterMode Commands:
 
 To use with CaveSurvey configure to work in meters
 
-CEM have specified precision of 1.5mm for the distance and 0.5' from the clinometer.
+CEM have specified precision of 1.5mm for the distance and 0.5' from the clinomete, see [this](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/CEMiLDM150Specs.pdf)
