@@ -14,4 +14,4 @@ See https://www.trimble.com/mappingGIS/laserace1000.aspx, http://www.hhhh.org/wi
 Bluetooth is com based and passive, messages are broadcasted to paired devices.
 
 
-Seem to be very accurate measuring device, even in environment with magnetic noise. Each shot gives all 3 distance/angle/declination measurements.
+Seem to be very accurate measuring device, even in environment with magnetic noise. Each shot gives all 3 distance/angle/declination measurements. [this](https://www.trimble.com/mappingGIS/laserace1000.aspx) is the manifacturer info provided, mirrored [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/LaserAce1000_UserGde_v1RevD.pdf).
