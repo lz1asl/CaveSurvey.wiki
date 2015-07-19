@@ -10,7 +10,7 @@ Supported Hardware
 ==================
 
 To use the basic functionalities you will need Android smartphone or tablet with version higher or equal to 2.1 (tested up to 4.4.2). Device's build-in compass can be used if present. In best case the device should be rugged and waterproof with reasonable battery life.
-In order to use measurement devices SPP Bluetooth profile is required. Currently CEM iLDM-150, Tribmle LaserAce 1000 and LTI TruPulse 360B are supported. You have to first pair and select the device from "Bluetooth Devices" menu. You will get status bar notifications for connected and disconnected device.
+In order to use measurement devices SPP Bluetooth profile is required. Currently CEM iLDM-150, Tribmle LaserAce 1000 and LTI TruPulse 360B are known to work, DistoX v2 coming soon. You have to first pair and select the device from "Bluetooth Devices" menu. You will get status bar notifications for connected and disconnected device.
 Before using the build-in sensors please first check them on the "Test Sensors" screen. If they are present and active (some devices need a "shake" to wake up) you can test their reported and actual accuracy. Based on this you can choose a sensor to be used. This is per-device setting.
 
 
