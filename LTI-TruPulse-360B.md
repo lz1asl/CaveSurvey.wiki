@@ -1,4 +1,5 @@
 Laser Technology Inc TruPulse 360B
+----------------------------------
 
 Protocol is plain text NMEA, each message may contain distance, angle and inclination. Once paired measurements are streamed over Bluetooth when read.
 
@@ -13,4 +14,8 @@ $PLTIT,HV,,,153.50,D,-8.10,D,,*41
 
 Documentation attached [here] (https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/LTI%20TruPulse%20360_English.2.pdf)
 
-To use with CaveSurvey configure to work with meters and degrees
+
+Usage
+-----
+
+To use with CaveSurvey configure to work with meters and degrees, all measurement types over Bluetooth.
