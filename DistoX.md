@@ -4,3 +4,5 @@ Select all measurements to come from Bluetooth, pair the device, select what are
 At some point could be optimized to store all available measurements as vectors for the current leg, not to create them one by one.
 
 Tested with DistoX 2 only.
+
+No calibration is available.
