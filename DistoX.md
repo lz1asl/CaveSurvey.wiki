@@ -3,6 +3,6 @@ The famous [DistoX](http://paperless.bheeb.ch/), copy of the specification avail
 Select all measurements to come from Bluetooth, pair the device, select what are you measuring (the leg/up/right.../vector etc) and press the button. Each measurement is read and deleted from the device.
 At some point could be optimized to store all available measurements as vectors for the current leg, not to create them one by one.
 
-Tested with DistoX 2 only.
+Should work with both DistoX v1 and v2.
 
 No calibration is available.
