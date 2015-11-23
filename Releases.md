@@ -8,6 +8,57 @@
 
 ## Release History
 
+
+**1.20** 23.11.2015
+>- Upgrades and stability fixes
+- Integrated with OpensTopo to allow offline export to AutoCad, Therion and others (might not work for older devices)
+
+**1.19** 12.11.2015
+>- Introduced Settings screen
+- Added ability to submit bug reports
+
+**1.18** 31.10.2015
+>- Dialog resource leaks fixed
+- Color picker was too small on high resolution
+
+**1.17** 17.09.2015
+>- Drawing path not visible fix
+- Small UI improvements
+
+**1.16** 13.09.2015
+>- Drawing refactoring
+
+**1.15** 9.09.2015
+>- Resource leaks fixed
+- Improved sensors screen
+
+**1.14** 27.07.2015
+>- Experimental support for DistoX is added (no calibration, last shot is readed)
+
+**1.13** 15.07.201
+>- New device support added : LTI TruPulse 360B
+- Fixed bug with empty sketch screen
+- Info screen improved
+
+**1.12** 5.07.2015
+>- Different status bar icon for connected and disconnected device
+- Leg direction can be reversed
+- Fixed bug in map section view
+
+**1.11** 6.06.2015
+>- Bluetooth layer is updated, now there is a status bar notification for connected device
+- CEM devices should not turn off due to inactivity while connected
+- Bluetooth devices now can be used in the vector creation dialog
+- Probably fixed crash on Samsung devices with Android 4.2.2
+
+**1.10** 20.03.2015
+>- Map drawings can be saved with the grid scale
+- You can change the input devices for an existing survey
+
+**1.9** 16.01.2015
+>- Better map : grid now with scale, hide some details when too far away
+- Smaller APK
+
 **1.8** 30.12.2014
 >- Support Android 5.x
 - Allow manual build-in sensor selection
