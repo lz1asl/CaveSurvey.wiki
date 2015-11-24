@@ -113,4 +113,4 @@ Info/Export
 
  ![Project Info](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Info.png)
  
- The .xls can be directly used (just copy and paste) with [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) to further export to Therion, AutoCad etc.
+ The .xls can be directly used (just copy and paste) with [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) to further export to Therion, AutoCad etc. Furthermore for newer devices you can load embedded simplified version of OpensTopo to preview the 3D model and use direct offline export.
