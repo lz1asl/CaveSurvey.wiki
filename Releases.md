@@ -8,6 +8,12 @@
 
 ## Release History
 
+**1.21** 08.12.2015
+>- added validations of the project name causing failed excel or OpensTopo export
+- OpensTopo kml export now possible
+- OpensTopo Therion export fixed
+- less temp files generated
+- user message is now required to report error
 
 **1.20** 23.11.2015
 >- Upgrades and stability fixes
