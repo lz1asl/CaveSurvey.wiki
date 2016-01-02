@@ -38,7 +38,7 @@ Most Android devices have some sensors that can be used to read azimuth and incl
 For the latest option your measurement device should be supported (check our [list](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices) and help us make it longer), configured to work in meters and degrees and paired. You will see small system tray icon to notify you about the connection state. Note that some devices can measure only distance and others (like the DistoX) all three vector components needed. Your Android device need a SPP Bluetooth profile.
 
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.png) |
-![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.png)
+![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
 
 Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple names to avoid later problems.
 
