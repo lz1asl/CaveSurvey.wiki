@@ -3,22 +3,18 @@ User Guide
 
 * [About](#about)
 * [Preparation](#preparation)
-* [Data Collection]
+* Data Collection
  * [Legs](#legs)
  * [Stations](#stations)
 * [Map](#map)
 * [Data and Export](#data-and-export)
+* [Get in Touch and Resolving Problems](#get-in-touch-and-resolving-problems)
  
 
 About
 =====
 
-CaveSurvey helps you collect surveying data underground with your Android device. The guide below is divided into few main sections :
- * Evaluate the options
- * Learn how and collect the data
- * Export it
-
-Let's start.
+CaveSurvey helps you collect surveying data underground with your Android 2.1+ device. If you are lazy a demo video available [here](https://vimeo.com/115570548) and a presentation [here] (https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png). If you are not - let's start.
 
 
 Preparation
@@ -39,12 +35,12 @@ Most Android devices have some sensors that can be used to read azimuth and incl
 ![Read Azimuth](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInCompass.png) +
 ![Read Clino](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInClino.png)
 
-For the latest option your device should be supported (check our [list](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices) and help us make it longer) and paired. You will see small system tray icon to notify you about the connection state. Note that some devices can measure only distance and others (like the DistoX) all three vector components needed.
+For the latest option your measurement device should be supported (check our [list](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices) and help us make it longer), configured to work in meters and degrees and paired. You will see small system tray icon to notify you about the connection state. Note that some devices can measure only distance and others (like the DistoX) all three vector components needed. Your Android device need a SPP Bluetooth profile.
 
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.png) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.png)
 
-Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported.
+Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple names to avoid later problems.
 
 ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewSurvey.png) |
 ![Update Input Devices](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Stats_UpdateInputSource.png)
@@ -95,6 +91,8 @@ Beside the usual up/down/left/right you can also :
 ![Vector](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddVector.png) |
 ![Reverse](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/LegReverse.png)
 
+Once you are ready adding or editing a station you have to save it for the changes to take place.
+
 Map
 ===
 
@@ -106,9 +104,9 @@ We have created simple 2D map to let you do on-site error checking.
 It is not perfect but we have tried to :
  - visualize the legs, stations, side measurements, vectors
  - use the same gallery colors and station names as in the table
- - add a proportional grid
  - allow plan/section switch
  - allow zoom and translation
+ - keep the grid in sync with the map scale
 
 We keep the grid and the scale if you decide to add some annotations over the map:
 
@@ -128,3 +126,18 @@ You can either export directly in Microsoft [Excel](https://github.com/lz1asl/Ca
 ![OpensTopo](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/OpensTopo.png)
 
 All exported files are located under your project's folder and there is also a handy shortcut to browse them if you have compatible files manager installed.
+
+
+Get in Touch and Resolving Problems
+===================================
+
+We will be happy to get feedback and new ideas. Use our email cave.survey.project@gmail.com and project site https://github.com/lz1asl/CaveSurvey to contact us.
+
+Furthermore if you experience any error please report it:
+ * Go under Settings and switch the error reporting mode on
+ * Repeat the action that failed
+ * Go back to Settings and switch off the error reporting mode
+ * Shortly describe what's wrong in the dialog
+ * Logs from the error will be sent to us for analysis
+
+Good luck surveying!
