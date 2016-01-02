@@ -3,17 +3,9 @@ User Guide
 
 * [About](#about)
 * [Preparation](#preparation)
-* [Data Collection](#data-collection)
- * [Measurements Table](#table)
- * [Stations](#station)
-   * [Measurements Input](#input)
-   * [Measurements Input](#input)
-   * [Measurements Input](#input)
-   * [Measurements Input](#input)
-   * [Measurements Input](#input)
-   * [Measurements Input](#input)
- * [Legs](#leg)
- * [Galleries](#gallery)
+* [Data Collection]
+ * [Legs](#legs)
+ * [Stations](#stations)
 * [Map](#map)
 * [Data and Export](#data-and-export)
  
@@ -58,10 +50,50 @@ Now you are ready to create a survey project. Note you can change the input devi
 ![Update Input Devices](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Stats_UpdateInputSource.png)
 
 
-Data Collection
-===============
+Legs
+====
 
-TODO
+Once withing a survey project let's start adding data.
+
+![Add](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Add.png)
+
+Note each action is performed for the current leg, so there is an option to change it. Each leg can be followed by another leg (A0->A1->A2), we can start another gallery (A, B, C ...) or we can split it adding intermediate station.
+
+![Add Middle](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddMiddlePoint.png)
+
+The legs are visualized in a table, last column presenting a hint about the extra attributes (e.g. photos, drawings, notes, vectors, gps locations ...).
+
+![Table](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table.png)
+
+
+Stations
+========
+
+The required station attributes are length and azimuth. First select a field and then if configured and present you can use :
+ * your Bluetooth device for all "distance" fields
+ * either Bluetooth device or build-in sensor for all "angle" fields
+
+If there is a value already present in the field press twice. The result will be populated in the selected field(s).
+
+For the build-in sensors point to the target and hold still for 3 seconds, keep in mind the precision displayed.
+
+There is much more that can be added:
+
+![Point](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point.png) |
+![PointActions](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/PointActions.png)
+
+Beside the usual up/down/left/right you can also :
+ * Add a free text note
+ * Take photos, each photo is associated with the current station
+ * Add simple sketch, also associated with the station
+ * Add GPS location at any entrance station, stored in WGS84 decimal degrees with altitude and accuracy reported
+ * Add measurement in any direction (vector)
+ * Reverse a leg in case you measure back and forth from a station
+ * Delete the last leg of a gallery
+
+![Drawing](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Drawing.png) |
+![Vector](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddVector.png) |
+![Reverse](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/LegReverse.png)
 
 Map
 ===
