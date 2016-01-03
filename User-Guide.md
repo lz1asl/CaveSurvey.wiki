@@ -14,7 +14,7 @@ User Guide
 About
 =====
 
-CaveSurvey helps you collect surveying data underground with your Android 2.1+ device. If you are lazy a demo video available [here](https://vimeo.com/115570548) and a presentation [here] (https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png). If you are not - let's start.
+CaveSurvey helps you collect surveying data underground with your Android 2.1+ device. If you are lazy a demo video is available [here](https://vimeo.com/115570548) and a presentations [here] (https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png). If you are not - let's start.
 
 
 Preparation
@@ -53,7 +53,7 @@ Once withing a survey project let's start adding data.
 
 ![Add](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Add.png)
 
-Note each action is performed for the current leg, so there is an option to change it. Each leg can be followed by another leg (A0->A1->A2), we can start another gallery (A, B, C ...) or we can split it adding intermediate station.
+Note each action is performed for the current leg, so there is an option to change it. Each leg can be followed by another leg (A0->A1->A2), we can start another gallery (A, B, C ...) or we can split it adding intermediate stations.
 
 ![Add Middle](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddMiddlePoint.png)
 
@@ -83,7 +83,7 @@ Beside the usual up/down/left/right you can also :
  * Take photos, each photo is associated with the current station
  * Add simple sketch, also associated with the station
  * Add GPS location at any entrance station, stored in WGS84 decimal degrees with altitude and accuracy reported
- * Add measurement in any direction (vector)
+ * Add measurements in any direction (vectors)
  * Reverse a leg in case you measure back and forth from a station
  * Delete the last leg of a gallery
 
