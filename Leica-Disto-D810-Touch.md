@@ -11,4 +11,4 @@ Tested with D810 but probably all Leica Bluetooth LE Disto devices will use the 
 Usage
 =====
 
-Configure to measure in meters and degrees and to use unencrypted Disto protocol.
+Configure to measure in meters and +/-90 degrees and to use unencrypted Disto protocol.
