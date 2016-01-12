@@ -35,7 +35,7 @@ Most Android devices have some sensors that can be used to read azimuth and incl
 ![Read Azimuth](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInCompass.png) +
 ![Read Clino](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInClino.png)
 
-For the latest option your measurement device should be supported (check our [list](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices) and help us make it longer), configured to work in meters and degrees and paired. Then you will see it in the list of all available compatible devices found and a small system tray icon will notify you about the connection state. Note that some devices can measure only distance and others (like the DistoX) all three vector components needed. Your Android device need a SPP Bluetooth profile.
+For the latest option your measurement device should be supported (check our [list](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices) and help us make it longer), configured to work in meters and degrees and paired. Classic Bluetooth devices require a Bluetooth SPP profile (but will work with older devices) while Bluetooth LE devices require Android 4.3 or higher. You will see them in the list of all available compatible devices found and a small system tray icon will notify you about the connection state. Note that some devices can measure only distance and others (like the DistoX, LTI and Trimble) all three vector components needed.
 
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.png) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
