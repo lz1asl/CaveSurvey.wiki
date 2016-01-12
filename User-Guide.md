@@ -120,7 +120,7 @@ There are some statistics on the Data page:
 
 ![Stats](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/DataStats.png)
 
-You can either export directly in Microsoft [Excel](https://github.com/lz1asl/CaveSurvey/wiki/Data-Export) or use the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) for Therion, AutoCad, Google Earth and other formats.
+From there you can either export directly in Microsoft [Excel](https://github.com/lz1asl/CaveSurvey/wiki/Data-Export) or use the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) for Therion, AutoCad, Google Earth and other formats.
 
 ![Excel](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ExcelExport.png) |
 ![OpensTopo](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/OpensTopo.png)
