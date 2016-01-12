@@ -5,10 +5,11 @@ One of the goals of CaveSurvey is to let you collect data with with the devices 
 
 | Name | Description |
 | ---- | ----------- |
-| [CEM iLDM-150](https://github.com/lz1asl/CaveSurvey/wiki/iLDM-150) | laser distance meter (IP54) with built-in clinometer |
-| [Trimble LaserAce 1000](https://github.com/lz1asl/CaveSurvey/wiki/Laser-Ace-100) | professional tool |
-| [LTI TruPulse 360B](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360B) | very long range |
-| [DistoX](https://github.com/lz1asl/CaveSurvey/wiki/DistoX) | most popular for caving |
+| [CEM iLDM-150](https://github.com/lz1asl/CaveSurvey/wiki/iLDM-150) | Chinese laser distance meter with built-in clinometer |
+| [Trimble LaserAce 1000](https://github.com/lz1asl/CaveSurvey/wiki/Laser-Ace-100) | Professional tool |
+| [LTI TruPulse 360B](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360B) | Very long range |
+| [DistoX](https://github.com/lz1asl/CaveSurvey/wiki/DistoX) | Most popular caving mapping device |
+| [Leica Disto D810](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D810-Touch) | Leica Disto's with Bluetooth LE |
 
 
-There are also other devices with Bluetooth support from Bosh, Leica, Stabila, etc. Contact us if you have one of them and you would like to help with the integration. We do have work in progress with devices from Bosch and Leica.
+There are also other devices with Bluetooth support from Bosh, Leica, Stabila, etc. Contact us if you have one of them and you would like to help with the integration.
