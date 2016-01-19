@@ -12,6 +12,6 @@ Tested with D810 but probably all Leica Bluetooth LE Disto devices will use the 
 Usage
 =====
 
-Configure to measure in meters and +/-90 degrees.
+Configure to measure in meters and +/-90 degrees, enable the inclination sensor and pair.
 
 If only distance is returned you may need to start/stop the Bluetooth on your Android and connect again (open the Bluetooth devices screen).
