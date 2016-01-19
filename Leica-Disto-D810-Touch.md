@@ -13,3 +13,5 @@ Usage
 =====
 
 Configure to measure in meters and +/-90 degrees.
+
+If only distance is returned you may need to start/stop the Bluetooth on your Android and connect again (open the Bluetooth devices screen).
