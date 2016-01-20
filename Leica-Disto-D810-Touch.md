@@ -14,4 +14,4 @@ Usage
 
 Configure to measure in meters and +/-90 degrees, enable the inclination sensor and pair.
 
-If only distance is returned you may need to start/stop the Bluetooth on your Android and connect again (open the Bluetooth devices screen).
+If you see on screen error while connection you may need to retry to connect again in order to use inclination.
