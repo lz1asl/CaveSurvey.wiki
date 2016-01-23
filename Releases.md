@@ -8,6 +8,10 @@
 
 ## Release History
 
+**1.22** 23.01.2015
+>- Added missing precision for build-in inclination dialog
+- Can get measurements from Leica Disto D810 Touch for Android devices with Bluetooth LE. Probably more Leica Disto devices will also work.
+
 **1.21** 08.12.2015
 >- added validations of the project name causing failed excel or OpensTopo export
 - OpensTopo kml export now possible
