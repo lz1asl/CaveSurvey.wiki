@@ -9,7 +9,7 @@
 ## Release History
 
 **1.23** 04.02.2016
->- Automated backups added
+>- May create automated backups
 
 **1.22** 23.01.2016
 >- Added missing precision for build-in inclination dialog
