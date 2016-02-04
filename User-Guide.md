@@ -125,7 +125,8 @@ From there you can either export directly in Microsoft [Excel](https://github.co
 ![Excel](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ExcelExport.png) |
 ![OpensTopo](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/OpensTopo.png)
 
-All exported files are located under your project's folder and there is also a handy shortcut to browse them if you have compatible files manager installed.
+All exported files are located under your project's folder and there is also a handy shortcut to browse them if you have compatible files manager installed. 
+The project files will be located on the SD card if you have one. There is bigger probability that your SD card might survive if you drop your device. To further minimize the risk of losing a lot of data enable the automated backups from the Settings screen. It will export your active project to the SD card every five minutes.
 
 
 Get in Touch and Resolving Problems
