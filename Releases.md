@@ -8,7 +8,10 @@
 
 ## Release History
 
-**1.22** 23.01.2015
+**1.23** 04.02.2016
+>- Automated backups added
+
+**1.22** 23.01.2016
 >- Added missing precision for build-in inclination dialog
 - Can get measurements from Leica Disto D810 Touch for Android devices with Bluetooth LE. Probably more Leica Disto devices will also work.
 
