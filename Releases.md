@@ -8,6 +8,11 @@
 
 ## Release History
 
+**1.24** 10.04.2016
+>- Up and down measurements now visible on the section map
+>- Fix "Bluetooth not enabled" message for older devices
+>- Fix bug reversing leg with azimuth in grads
+
 **1.23** 04.02.2016
 >- May create automated backups
 
