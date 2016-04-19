@@ -8,6 +8,11 @@
 
 ## Release History
 
+**1.25** 10.04.2016
+>- Fix Therion export with middle points
+>- Fix OpensTopo integration with vector without slope
+>- Fallback to internal storage if external storage is unavailable
+
 **1.24** 10.04.2016
 >- Up and down measurements now visible on the section map
 >- Fix "Bluetooth not enabled" message for older devices
