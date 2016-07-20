@@ -8,6 +8,14 @@
 
 ## Release History
 
+**1.26** 20.07.2016
+>- Can easily add multiple vectors
+>- Can move the app between the SD card and internal memory
+>- Can manually assign GPS coordinates
+>- Vector names removed in export in order to distinguish them from the main line
+>- Fix save photo after screen is rotated
+>- Fix error drawing the section
+
 **1.25** 10.04.2016
 >- Fix Therion export with middle points
 >- Fix OpensTopo integration with vector without slope
