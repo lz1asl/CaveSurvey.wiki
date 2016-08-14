@@ -8,23 +8,29 @@
 
 ## Release History
 
+**1.27** 14.08.2016
+>- Can now import surveys from another device (xls format)
+- Map should look better on big screens
+- More gallery colors
+- Better version description in About dialog
+
 **1.26** 20.07.2016
 >- Can easily add multiple vectors
->- Can move the app between the SD card and internal memory
->- Can manually assign GPS coordinates
->- Vector names removed in export in order to distinguish them from the main line
->- Fix save photo after screen is rotated
->- Fix error drawing the section
+- Can move the app between the SD card and internal memory
+- Can manually assign GPS coordinates
+- Vector names removed in export in order to distinguish them from the main line
+- Fix save photo after screen is rotated
+- Fix error drawing the section
 
 **1.25** 10.04.2016
 >- Fix Therion export with middle points
->- Fix OpensTopo integration with vector without slope
->- Fallback to internal storage if external storage is unavailable
+- Fix OpensTopo integration with vector without slope
+- Fallback to internal storage if external storage is unavailable
 
 **1.24** 10.04.2016
 >- Up and down measurements now visible on the section map
->- Fix "Bluetooth not enabled" message for older devices
->- Fix bug reversing leg with azimuth in grads
+- Fix "Bluetooth not enabled" message for older devices
+- Fix bug reversing leg with azimuth in grads
 
 **1.23** 04.02.2016
 >- May create automated backups
