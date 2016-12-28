@@ -8,6 +8,12 @@
 
 ## Release History
 
+**1.28** 28.12.2016
+>- Auto scroll to the active leg
+- Map scale adjustment
+- Better map crop for the drawing screen
+- Better version info (link to releases added)
+
 **1.27** 14.08.2016
 >- Can now import surveys from another device (xls format)
 - Map should look better on big screens
