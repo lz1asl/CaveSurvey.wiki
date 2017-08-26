@@ -5,7 +5,7 @@ Cheap chinese laser distance meter with +/-90' clinometer and Bluetooth LE. The 
 
 [Search](http://www.google.com/search?q=mileseey+dtape+5t) google as their site is not up to date.
 
-Can read only distance via Bluetooth. Clinometer readings available only on screen. Still not released in the app store.
+Can read only distance via Bluetooth. Clinometer readings available only on screen.
 
 Usage
 =====
