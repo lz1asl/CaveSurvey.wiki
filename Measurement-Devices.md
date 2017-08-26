@@ -11,6 +11,7 @@ One of the goals of CaveSurvey is to let you collect data with with the devices 
 | [DistoX](https://github.com/lz1asl/CaveSurvey/wiki/DistoX) | Most popular caving mapping device |
 | [Leica Disto D810](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D810-Touch) | Leica Disto's with Bluetooth LE |
 | [Mileseey dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5) | Cheap device with offline clino |
+| [Mileseey T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-77) | Robust device with offline clino |
 
 
 There are also other devices with Bluetooth support from Bosh, Leica, Stabila, etc. Contact us if you have one of them and you would like to help with the integration.
