@@ -8,6 +8,9 @@
 
 ## Release History
 
+**1.30** 26.08.2017
+- Support for Mileseey T7 added
+- Device communication fixes
 
 **1.29** 27.07.2017
 - Support for Mileseey d5t added
