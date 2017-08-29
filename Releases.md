@@ -8,6 +8,9 @@
 
 ## Release History
 
+**1.31** 29.08.2017
+- Improved BLE devices support
+
 **1.30** 26.08.2017
 - Support for Mileseey T7 added
 - Device communication fixes
