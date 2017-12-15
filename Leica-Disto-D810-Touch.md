@@ -1,17 +1,19 @@
-Details
-=======
-
-Can measure distance up to 200 meters, full inclination and has a compass. Unfortunately the compass is not available over Bluetooth. Bluetooth 4.0 (LE or Smart) capable device is required.
-
-Device page is [here](http://lasers.leica-geosystems.com/disto/d810-touch). For the compass it says :
+Device
+------
+Leica Disto d810 Touch is laser distance meter with up to 200m range and full inclination. The build-in compass cannot be used for surveying:
  > The compass is useful for answering questions like, "Wait. Is this the north elevation or the west elevation?" or "Which way am I facing?"
 
-Tested with D810 but probably all Leica Bluetooth LE Disto devices will use the same protocol. Please let us know if you have tested with another one.
+http://lasers.leica-geosystems.com/disto/d810-touch
+
+Protocol
+--------
+
+Bluetooth 4.0 (LE or Smart) capable device is required.
 
 
 Usage
 =====
 
-Configure to measure in meters and +/-90 degrees, enable the inclination sensor and pair.
-
-If you see on screen error while connection you may need to retry to connect again in order to use inclination.
+ - Configure to measure in meters and +/-90 degrees
+ - Enable the inclination sensor and pair.
+ - If you see on screen error while connection you may need to connect again in order to use inclination.
