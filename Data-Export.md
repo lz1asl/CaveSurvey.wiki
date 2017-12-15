@@ -22,4 +22,4 @@ Data Import in Desktop Tools
 ============================
 
 Once in Excel format data should be pretty easy to manipulate, also (in)directly import in other tools.
- - For example you can use [OpensTopo](http://www.openspeleo.org/opstopo/) to convert it to Google Earth kml, AutoCad dxf, svg or Therion by just selecting the cells and copy-paste them in OpensTopo.
+ - For example you can use [OpensTopo](http://www.openspeleo.org/opstopo/) to convert it to Google Earth kml, AutoCad dxf, svg or Therion by just selecting the cells and copy-paste them in OpensTopo. Same export can be run from within CaveSurvey.
