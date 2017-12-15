@@ -13,4 +13,5 @@ Usage
 -----
 
  - Configure to measure in meters and turn Bluetooth on.
+ - Configure distance over Bluetooth
  - New distance readings will appear in the active distance aware cells.
