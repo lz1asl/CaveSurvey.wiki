@@ -1,7 +1,15 @@
-Laser Technology Inc TruPulse 360B
-----------------------------------
+Device
+------
 
-Protocol is plain text NMEA, each message may contain distance, angle and inclination. Once paired measurements are streamed over Bluetooth when read.
+Laser Technology Inc TruPulse 360B is optical device that provices distance, clino and compass.
+
+http://www.lasertech.com/TruPulse-360-Rangefinder.aspx or [here] (https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/LTI%20TruPulse%20360_English.2.pdf)
+
+
+Protocol
+--------
+
+Protocol is plain text NMEA, each message may contain distance, angle and inclination. Once paired measurements are streamed over Bluetooth.
 
 Example:
 ~~~
@@ -11,11 +19,8 @@ $PLTIT,HV,,,153.50,D,-8.10,D,,*41
 ~~~
 
 
-
-Documentation attached [here] (https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/LTI%20TruPulse%20360_English.2.pdf)
-
-
 Usage
 -----
 
-To use with CaveSurvey configure to work with meters and degrees, all measurement types over Bluetooth.
+ - Configure to work with meters and degrees
+ - All measurement types over Bluetooth.
