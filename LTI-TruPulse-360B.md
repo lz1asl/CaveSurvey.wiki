@@ -1,7 +1,7 @@
 Device
 ------
 
-Laser Technology Inc TruPulse 360B is optical device that provices distance, clino and compass.
+Laser Technology Inc TruPulse 360B is optical device that provices distance, clino and compass. Range up to 2 kilometers.
 
 http://www.lasertech.com/TruPulse-360-Rangefinder.aspx or [here] (https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/LTI%20TruPulse%20360_English.2.pdf)
 
