@@ -1,8 +1,19 @@
-The famous [DistoX](http://paperless.bheeb.ch/), copy of the specification available [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/DistoX/DistoXAdvancedInformation.pdf) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/DistoX/InsideDistoX2.pdf).
+Device
+------
 
-Select all measurements to come from Bluetooth, pair the device, select what are you measuring (the leg/up/right.../vector etc) and press the button. Each measurement is read and deleted from the device.
-At some point could be optimized to store all available measurements as vectors for the current leg, not to create them one by one.
+The famous DistoX designed for cave surveying. Combines Leica device and extension board to provide distance, clino, azimuth and Bluetooth communication. Should work with both DistoX v1 and v2. No calibration is available.
 
-Should work with both DistoX v1 and v2.
+http://paperless.bheeb.ch/
 
-No calibration is available.
+
+Protocol
+-------
+Binary serial protocol documented [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/DistoX/DistoXAdvancedInformation.pdf) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/DistoX/InsideDistoX2.pdf).
+
+Credits to [SexyTopo](https://github.com/richsmith/sexytopo) for the implementation used in CaveSurvey.
+
+Usage
+-----
+ - Select all measurements to come from Bluetooth
+ - First select what are you measuring (the leg/up/right.../vector etc) then operate the device 
+ - Each measurement is read and deleted from the device
