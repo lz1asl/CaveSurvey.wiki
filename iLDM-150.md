@@ -1,3 +1,23 @@
+Device
+------
+
+Cheap device with 70m range and +/-65' clinometer. Precision of 1.5mm for the distance and 0.5' from the clinometer
+
+http://www.cem-instruments.in/product.php?pname=iLDM-150
+
+[Specifications](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/CEMiLDM150Specs.pdf)
+
+
+
+Usage
+-----------------------
+To use with CaveSurvey:
+ - Configure to work in meters and degrees, distance and inclination to come over Bluetooth.
+ - For distance select a cell and press the measurement button on the device twice. 
+ - For inclination switch to the "inclination" mode and select the inclination cell, you should see measurements updated in real time; press a key to fix the current value
+
+
+
 iLDM Bluetooth Protocol
 -----------------------
 
@@ -54,11 +74,4 @@ MeterMode Commands:
 - 13 = AutoVertical
 - 14 = AutoThreeTriangle1
 - 15 = AutoThreeTriangle2
-
-
-CEM have specified precision of 1.5mm for the distance and 0.5' from the clinomete, see [this](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/CEMiLDM150Specs.pdf)
-
-Usage
------------------------
-To use with CaveSurvey configure to work in meters and degrees, distance and inclination to come over Bluetooth. For distance select a cell and press the measurement button on the device twice. For inclination switch to the "inclination" mode and select the inclination cell, you should see measurements updated in real time; press a key to fix the current one
 
