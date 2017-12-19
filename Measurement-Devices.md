@@ -1,9 +1,14 @@
-One of the goals of CaveSurvey is to let you collect data with with the devices you have. Currently there are the following data input options:
+## Measurements Input
+
+One of the goals of CaveSurvey is to let you collect data with with the devices you have. Currently the following data input options are available:
 
  - Any device with manual data input (keyboard typing)
  - Build-in android sensors
- - Devices that emulates Bluetooth keyboard
- - One of the integrated Bluetooth enabled devices:
+ - Devices that emulate Bluetooth keyboard
+ - One of the integrated Bluetooth enabled devices
+
+## Devices
+The following devices should be able to send data to CaveSurvey :
 
 | Brand | Model | Note |
 | ---- | ------ | ---------- |
@@ -14,7 +19,12 @@ One of the goals of CaveSurvey is to let you collect data with with the devices 
 | LTI | [TruPulse 360B](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360B) | Rangefinder with compass, clinometer and very long range|
 | Mileseey | [dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5) and [T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-T7) | Distance meters with offline clino |
 | Trimble | [LaserAce 1000](https://github.com/lz1asl/CaveSurvey/wiki/Laser-Ace-100) | GIS rangefinder with compass and clinometer|
-
-
-
 Contact us if you have another device and you would like to help with the integration.
+
+## General usage
+ - Older devices use COM, newer LE (Android 4.3+) profile Bluetooth connection
+ - Beside distance, some devices can read inclination and just few of them also azimuth. Most of them need to be configured to work in single measurement mode, meters and degrees
+ - The survey should be configured accordingly which measurements and units to use
+ - There could be many paired but single active Bluetooth measurement device
+ - Each measurement (one at a time) is automatically read in the current active positon (e.g. select "up" and then measure with the device)
+ - Multiple values for the active leg/vector are accepted from devices that provide them (e.g. distance + clino or distance + clino + azimuth). Rest of the measurement components can be populated manually or with the build-in sensors.
