@@ -1,7 +1,7 @@
 Device
 ------
 
-Chinese laser distance meter with +/-90' clinometer. The model tested can read up to 80 meters.
+Chinese laser distance meter with +/-90' clinometer. Up to 80 meters range and offline clino.
 
 http://www.mileseey.net/index.php?m=Goods&a=show&id=52
 
