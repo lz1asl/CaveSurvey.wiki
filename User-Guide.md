@@ -14,7 +14,7 @@ User Guide
 About
 =====
 
-CaveSurvey helps you collect surveying data underground with your Android 2.1+ device. If you are lazy a demo video is available [here](https://vimeo.com/115570548) and a presentations [here] (https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png). If you are not - let's start.
+CaveSurvey helps you collect surveying data underground with your Android 2.1+ device. If you are lazy a demo video is available [here](https://vimeo.com/115570548) and a presentations [here](https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png). If you are not - let's start.
 
 
 Preparation
