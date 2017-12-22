@@ -14,7 +14,7 @@ The following devices should be able to send data to CaveSurvey :
 | ---- | ------ | ---------- |
 | Bosch | [GLM 100 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschGLM100C), [GLM 50 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschGLM50C), [PLR 30 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR30C), [PLR 40 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR40C), [PLR 50 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR50C) | Integration with GLM based devices is coming soon thanks to the Bosch Power Tools Team |
 | CEM | [iLDM-150](https://github.com/lz1asl/CaveSurvey/wiki/iLDM-150) | Distance meter with built-in clinometer |
-| DistoX | [v1 and v2](https://github.com/lz1asl/CaveSurvey/wiki/DistoX) | The most popular cave mapping device |
+| DistoX | [DistoX and DistoX2](https://github.com/lz1asl/CaveSurvey/wiki/DistoX) | The most popular cave mapping device |
 | Leica | [Disto D810 Touch](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D810-Touch), [Disto D110](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D110) and probably [others](https://precision.leica-geosystems.com/disto/) | Leica Disto's with Bluetooth LE |
 | LTI | [TruPulse 360B](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360B) | Rangefinder with compass, clinometer and very long range|
 | Mileseey | [dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5) and [T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-T7) | Distance meters with offline clino |
