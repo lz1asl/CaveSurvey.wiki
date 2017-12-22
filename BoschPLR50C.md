@@ -16,5 +16,5 @@ Usage
 -----
 
  - Configure distance and inclination over Bluetooth
- - Device should be in single measurement mode
+ - Device should be in indirect measurement mode
  - Readings will be populated in the active distance and inclination aware cells
