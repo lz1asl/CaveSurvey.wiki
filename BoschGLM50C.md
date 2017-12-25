@@ -10,6 +10,8 @@ Protocol
 
 Provides both Bluetooth standard and LE over proprietary protocol. First one is implemented in order to work with older devices. Thanks to the Bosch Power Tools team for the support.
 
+TODO auto enter in the proper measurement mode on connect.
+
 
 Usage
 -----
