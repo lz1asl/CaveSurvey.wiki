@@ -9,7 +9,9 @@ https://www.bosch-do-it.com/gb/en/diy/tools/plr-40-c-3165140814409-199929.jsp
 Protocol
 --------
 
-Provides both Bluetooth standard and LE over proprietary protocol. First one is implemented in order to work with older devices. Thanks to the Bosch Power Tools team for the support.
+Provides both Bluetooth standard and LE over proprietary protocol. First one is used in order to work with older devices. 
+
+Implemented with support from [Bosch Power Tools](mailto:app.support@bosch.com).
 
 
 Usage
