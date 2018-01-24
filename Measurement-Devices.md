@@ -12,7 +12,7 @@ The following devices should be able to send data to CaveSurvey :
 
 | Brand | Model | Note |
 | ---- | ------ | ---------- |
-| Bosch | [GLM 100 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschGLM100C), [GLM 50 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschGLM50C), [PLR 30 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR30C), [PLR 40 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR40C), [PLR 50 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR50C) | Integration with GLM based devices is coming soon thanks to the Bosch Power Tools Team |
+| Bosch | [GLM 100 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschGLM100C), [GLM 50 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschGLM50C), [PLR 30 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR30C), [PLR 40 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR40C), [PLR 50 C](https://github.com/lz1asl/CaveSurvey/wiki/BoschPLR50C) | Bosch GLM and PLR laser distance meters |
 | CEM | [iLDM-150](https://github.com/lz1asl/CaveSurvey/wiki/iLDM-150) | Distance meter with built-in clinometer |
 | DistoX | [DistoX and DistoX2](https://github.com/lz1asl/CaveSurvey/wiki/DistoX) | The most popular cave mapping device |
 | Leica | [Disto D810 Touch](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D810-Touch), [Disto D110](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D110) and probably [others](https://precision.leica-geosystems.com/disto/) | Leica Disto's with Bluetooth LE |
