@@ -8,6 +8,11 @@
 
 ## Release History
 
+**1.32** 24.01.2018
+- Support for 5 Bosch PLR and GLM devices added
+- Multiple UI improvements and menu optimizations
+- Library updates
+
 **1.31** 29.08.2017
 - Improved BLE devices support
 
