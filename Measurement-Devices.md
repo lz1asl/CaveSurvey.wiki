@@ -8,7 +8,7 @@ One of the goals of CaveSurvey is to let you collect data with with the devices 
  - One of the integrated Bluetooth enabled devices
 
 ## Devices
-The following devices should be able to send data to CaveSurvey :
+The following 14+ devices should be able to send data to CaveSurvey :
 
 | Brand | Model | Note |
 | ---- | ------ | ---------- |
