@@ -8,6 +8,10 @@
 
 ## Release History
 
+**1.33** 15.05.2018
+- Support for LTI TruPulse 360R added
+- Remove anoying pop-up
+
 **1.32** 24.01.2018
 - Support for 5 Bosch PLR and GLM devices added
 - Multiple UI improvements and menu optimizations
