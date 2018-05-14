@@ -2,7 +2,7 @@
 ## Download
 
 * Official release at [Google Play](https://play.google.com/store/apps/details?id=com.astoev.cave.survey)
-* [Latest](https://razhodki.ci.cloudbees.com/job/CaveSurvey/lastSuccessfulBuild/artifact/build/outputs/apk/CaveSurvey-defaultFlavor-release.apk) beta build
+* ~~[Latest](https://razhodki.ci.cloudbees.com/job/CaveSurvey/lastSuccessfulBuild/artifact/build/outputs/apk/CaveSurvey-defaultFlavor-release.apk) beta build~~
 
 
 
