@@ -23,7 +23,7 @@ Preparation
 CaveSurvey uses the classic survey approach with consecutive legs and measurement stations. All you need to do is to perform the measurements and fill them in. Depending of the measurement devices you have you can either:
  * Enter data manually with the keyboard
  * Leverage the build-in sensors
- * Leverage Bluetooth enabled devices
+ * Leverage Bluetooth enabled [devices](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices)
 
 For manual data entry there is nothing to prepare or configure. Take your tape and geological compass and just record the measurements with the keyboard instead on paper. All the data will be in sync, ready to preview and export.
 
