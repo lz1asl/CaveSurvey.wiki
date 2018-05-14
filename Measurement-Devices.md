@@ -8,7 +8,7 @@ One of the goals of CaveSurvey is to let you collect data with with the devices 
  - One of the integrated Bluetooth enabled devices
 
 ## Devices
-The following 14+ devices should be able to send data to CaveSurvey :
+The following 15+ devices should be able to send data to CaveSurvey:
 
 | Brand | Model | Note |
 | ---- | ------ | ---------- |
@@ -20,7 +20,7 @@ The following 14+ devices should be able to send data to CaveSurvey :
 | Mileseey | [dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5) and [T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-T7) | Distance meters with offline clino |
 | Trimble | [LaserAce 1000](https://github.com/lz1asl/CaveSurvey/wiki/Laser-Ace-100) | GIS rangefinder with compass and clinometer|
 
-Contact us if you have another device and you would like to help with the integration.
+The list is probably longer. Please contact us if you have another device and you would like to help with the integration.
 
 ## General usage
  - Older devices use COM, newer LE (Android 4.3+) profile Bluetooth connection
