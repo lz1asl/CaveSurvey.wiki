@@ -1,3 +1,6 @@
+
+![Architecture](https://raw.github.com/lz1asl/CaveSurvey/master/doc/CaveSurvey%20Architecture.png)
+
 - Android phones or tablets
 - Min supported version 2.1 (oldest Android phone I have, nothing specific in 2.1), build agains 6.0
 - Using the SQLLite database with ORMLite
