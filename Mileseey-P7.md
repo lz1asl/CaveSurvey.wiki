@@ -9,7 +9,7 @@ https://www.mileseey.net/index.php?m=Goods&a=show&id=53
 Protocol
 --------
 
-Distance over Bluetooth LE. Clinometer readings available only on screen.
+Distance over Bluetooth LE. Clinometer readings available only on screen (?).
 
 Usage
 -----
