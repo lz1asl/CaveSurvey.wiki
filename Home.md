@@ -1,3 +1,3 @@
 Welcome to the CaveSurvey wiki!
 
-Consult the [User Guide](User-Guide) first.
+Start with the [User Guide](User-Guide) and the [Supported Devices](Measurement-Devices).
