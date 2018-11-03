@@ -8,6 +8,11 @@
 
 ## Release History
 
+**1.34** 03.10.2018
+- Support for Mileseey P7 and Suaoki P7 added (full credit to f3sty)
+- Point pictures links added
+- Library updates
+
 **1.33** 15.05.2018
 - Support for LTI TruPulse 360R added
 - Remove anoying popup
