@@ -17,7 +17,8 @@ The following 15+ devices should be able to send data to CaveSurvey:
 | DistoX | [DistoX and DistoX2](https://github.com/lz1asl/CaveSurvey/wiki/DistoX) | The most popular cave mapping device |
 | Leica | [Disto D810 Touch](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D810-Touch), [Disto D110](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D110) and probably [others](https://precision.leica-geosystems.com/disto/) | Leica Disto's with Bluetooth LE |
 | LTI | TruPulse [360B](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360B), [360R](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360R) | Rangefinders with compass, clinometer and very long range|
-| Mileseey | [dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5) and [T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-T7) | Distance meters with offline clino |
+| Mileseey | [dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5), [P7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-P7) and [T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-T7) | Distance meters with offline clino |
+| Suaoki | [P7](https://github.com/lz1asl/CaveSurvey/wiki/Suaoki-P7) | Laser distance meter with offline clino |
 | Trimble | [LaserAce 1000](https://github.com/lz1asl/CaveSurvey/wiki/Laser-Ace-100) | GIS rangefinder with compass and clinometer|
 
 The list is probably longer. Please contact us if you have another device and you would like to help with the integration.
