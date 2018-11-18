@@ -8,6 +8,11 @@
 
 ## Release History
 
+**1.35** 18.11.2018
+- Fixes storage issues from v1.34, now files in Documents/CaveSurvey on internal storage
+- Newer devices: dynamic permissions and no error reporter
+- Prefer installation on external storage
+
 **1.34** 03.10.2018
 - Support for Mileseey P7 and Suaoki P7 added (full credit to f3sty)
 - Point pictures links added
