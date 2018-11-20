@@ -8,6 +8,9 @@
 
 ## Release History
 
+**1.36** 20.11.2018
+- Chinese translation added (credit to floverow)
+
 **1.35** 18.11.2018
 - Fixes storage issues from v1.34, now files in Documents/CaveSurvey on internal storage
 - Newer devices: dynamic permissions and no error reporter
