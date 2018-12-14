@@ -18,6 +18,7 @@ One of the goals of CaveSurvey is to let you collect data with with the devices 
 | Leica | [Disto D810 Touch](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D810-Touch), [Disto D110](https://github.com/lz1asl/CaveSurvey/wiki/Leica-Disto-D110) and probably [others](https://precision.leica-geosystems.com/disto/) | Leica Disto's with Bluetooth LE |
 | LTI | TruPulse [360B](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360B) and [360R](https://github.com/lz1asl/CaveSurvey/wiki/LTI-TruPulse-360R) | Rangefinders with compass, clinometer and very long range|
 | Mileseey | [dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5), [P7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-P7) and [T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-T7) | Distance meters with offline clino |
+| Stanley | [TLM99s](https://github.com/lz1asl/CaveSurvey/wiki/Stanley-TLM99s) | Laser distance meter with simple design |
 | Suaoki | [P7](https://github.com/lz1asl/CaveSurvey/wiki/Suaoki-P7) | Laser distance meter with offline clino |
 | Trimble | [LaserAce 1000](https://github.com/lz1asl/CaveSurvey/wiki/Laser-Ace-100) | GIS rangefinder with compass and clinometer|
 
