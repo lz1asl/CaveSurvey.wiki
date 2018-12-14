@@ -1,14 +1,14 @@
 ## Measurements Input
 
-One of the goals of CaveSurvey is to let you collect data with with the devices you have. Currently the following data input options are available:
+One of the goals of CaveSurvey is to let you collect data with with the devices you already have. Currently the following data input options are available:
 
- - Any device with manual data input (keyboard typing)
+ - Manual data input
  - Build-in android sensors
  - Devices that emulate Bluetooth keyboard
- - One of the integrated Bluetooth enabled devices
+ - One of the integrated Bluetooth enabled devices (below)
 
 ## Devices
-The following 15+ devices should be able to send data to CaveSurvey:
+18+ devices are tested to work with CaveSurvey:
 
 | Brand | Model | Note |
 | ---- | ------ | ---------- |
@@ -25,8 +25,16 @@ The list is probably longer. Please contact us if you have another device and yo
 
 ## General usage
  - Older devices use COM, newer LE (Android 4.3+) profile Bluetooth connection
- - Beside distance, some devices can read inclination and just few of them also azimuth. Most of them need to be configured to work in single measurement mode, meters and degrees
- - The survey should be configured accordingly which measurements and units to use
- - There could be many paired but single active Bluetooth measurement device
- - Each measurement (one at a time) is automatically read in the current active positon (e.g. select "up" and then measure with the device)
- - Multiple values for the active leg/vector are accepted from devices that provide them (e.g. distance + clino or distance + clino + azimuth). Rest of the measurement components can be populated manually or with the build-in sensors.
+ - Depending on the device you might get any of distance/inclination/azimuth at once or a combination.
+ - Those with unusable (or not automatically set) default settings need to be configured to work in single measurement mode, meters and degrees
+ - The survey units should be configured accordingly
+ - First select measurement target (e.g. Up cell) and then trigger the device. 
+ - If multiple values (e.g. distance + clino or/and azimuth) are received they are applied to the current leg/vector.
+ - Rest of the measurements can be populated manually or with the build-in sensors.
+
+## Troubleshooting Tips
+ - Verify that your device supports the needed Bluetooth profile
+ - The device need to be paired first, only one device is active at a time
+ - Consult the device details page (above) for details
+ - Open again the Devices Screen (reconnects to the last device) 
+ - Restart both devices (or Airplane Mode on/off)
