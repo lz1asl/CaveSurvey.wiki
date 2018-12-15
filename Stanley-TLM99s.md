@@ -12,7 +12,7 @@ Distance is transmitted over Bluetooth LE. The message (10010002LLHHXX) contains
 
 Usage
 -----
-
+ - Warning, pairing fails on some devices (tested to work on Lenovo on the second attempt, not working on Samsung)
  - The device uses meters by default.
  - Configure distance over bluetooth
  - New distance readings will appear in the active distance aware cells.
