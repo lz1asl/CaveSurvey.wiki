@@ -8,6 +8,12 @@
 
 ## Release History
 
+**1.37** 16.12.2018
+- Stanley TLM99s support added
+- Updated Devices and Statistics screens 
+- Missing device notifications fixed
+- Small fixes
+
 **1.36** 20.11.2018
 - Chinese translation added (credit to floverow)
 
