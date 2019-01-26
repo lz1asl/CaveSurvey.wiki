@@ -8,6 +8,12 @@
 
 ## Release History
 
+**1.38** 27.01.2019 Bugfix release
+- Suaoki/Mileseey P7 devices were missing
+- Fix Excel export issue on some devices
+- Probably fix app freezing on settings screen on some devices
+- Back to public storage or warn about private files
+
 **1.37** 16.12.2018
 - Stanley TLM99s support added
 - Updated Devices and Statistics screens 
