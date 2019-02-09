@@ -8,12 +8,13 @@
 
 ## Release History
 
-**1.39**
+**1.39** 09.02.2019
 - OpensTopo side measurements shift fix
 - Improved loading screen and browsing survey files
 - Added internal sensors test fields
 - Sensor reading timeout now configurable
 - Allow simultaneously read of inclination and azimuth
+- Excel import fix
 
 **1.38** 27.01.2019 Bugfix release
 - Suaoki/Mileseey P7 devices were missing
