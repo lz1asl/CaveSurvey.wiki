@@ -8,7 +8,9 @@
 
 ## Release History
 
-Page left for historical reasons only. Newer releases are available at the [Releases](https://github.com/lz1asl/CaveSurvey/releases) section.
+_**Page left for historical reasons only. Newer releases are available at the [Releases](https://github.com/lz1asl/CaveSurvey/releases) section.**_
+
+
 
 **1.39** 09.02.2019
 - OpensTopo side measurements shift fix
