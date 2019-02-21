@@ -29,15 +29,24 @@ For manual data entry there is nothing to prepare or configure. Take your tape a
 
 ![Manual data entry](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ManualDataInput.png)
 
-Most Android devices have some sensors that can be used to read azimuth and inclination. We have prepared a screen so you can play with them on your device and decide whether to use them and which of them works for you. Once configured you can use them to read data. Note the sensor setting is global for the application.
+Most Android devices have some sensors that can be used to read azimuth and inclination. There are few sensors config options and much more is planned. Note the sensor setting is global for the application.
+![Sensors](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInSensors.jpg)
 
-![Sensors](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInSensors.png) - >
+Furthermore you can play with the sensors on your device and decide which of them works for you.
+![Sensors test](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInSensorsTest.jpg)
+
+Once configured you can use them to read data simultaneously:
+
+![Read Azimuth](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInCompassClino.jpg)
+
+or independent:
+
 ![Read Azimuth](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInCompass.png) +
 ![Read Clino](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInClino.png)
 
-For the latest option your measurement device should be supported (check our [list](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices) and help us make it longer), configured to work in meters and degrees and paired. Classic Bluetooth devices require a Bluetooth SPP profile (but will work with older devices) while Bluetooth LE devices require Android 4.3 or higher. You will see them in the list of all available compatible devices found and a small system tray icon will notify you about the connection state. Note that some devices can measure only distance and others (like the DistoX, LTI and Trimble) all three vector components needed.
+Measurements can be read from supported (check our [list](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices)) devices, configured to work in meters and degrees and paired. Classic Bluetooth devices require a Bluetooth SPP profile (but will work with older devices) while Bluetooth LE devices require Android 4.3 or higher. You will see them in the list of all available compatible devices found and a small system tray icon will notify you about the connection state. Note that some devices can measure only distance and others (like the DistoX, LTI and Trimble) all three vector components needed.
 
-![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.png) |
+![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.jpg) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
 
 Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple names to avoid later problems.
