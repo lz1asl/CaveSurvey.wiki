@@ -29,7 +29,8 @@ For manual data entry there is nothing to prepare or configure. Take your tape a
 
 ![Manual data entry](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ManualDataInput.png)
 
-Most Android devices have some sensors that can be used to read azimuth and inclination. There are few sensors config options and much more is planned. Note the sensor setting is global for the application.
+Most Android devices have some sensors that can be used to read azimuth and inclination. There are few sensors config options and much more is planned. Note the sensor settings are global for the application:
+
 ![Sensors](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInSensors.jpg)
 
 Furthermore you can play with the sensors on your device and decide which of them works for you.
