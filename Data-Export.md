@@ -1,7 +1,7 @@
 Export
 ======
 
-Once collected data from CaveSurvey (internally kept in SQL database) should be exported to be used at home. Export process is described in [[User Guide#infoexport]] and the output format is Microsoft Excel .xls.
+Once collected data from CaveSurvey (internally kept in SQL database) should be exported to be used at home. Export process is described in [User Guide](https://github.com/lz1asl/CaveSurvey/wiki/User-Guide#data-and-export) and the output format is Microsoft Excel .xls.
 
 Excel Data Format
 =================
