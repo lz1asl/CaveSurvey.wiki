@@ -8,9 +8,7 @@ https://www.boschtools.com/us/en/boschtools-ocs/laser-measuring-glm-50-c-128522-
 Protocol
 --------
 
-Provides both Bluetooth standard and LE over proprietary protocol. First one is used in order to work with older devices. 
-
-Implemented with support from [Bosch Power Tools](mailto:app.support@bosch.com).
+See [Bosch Devices](https://github.com/lz1asl/CaveSurvey/wiki/Bosch-Devices).
 
 TODO auto enter the proper measurement mode on connect (See GLM 100 C).
 
