@@ -52,7 +52,7 @@ Measurements can be read from supported (check our [list](https://github.com/lz1
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.jpg) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
 
-Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple names to avoid later problems.
+Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple names to avoid later problems. Survey can also be created from existing Excel file (see below).
 
 ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewSurvey.png) |
 ![Update Input Devices](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Stats_UpdateInputSource.png)
@@ -132,14 +132,14 @@ There are some statistics on the Data page:
 
 ![Stats](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/DataStats.png)
 
-From there you can either export directly in Microsoft [Excel](https://github.com/lz1asl/CaveSurvey/wiki/Data-Export) or use the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) for Therion, AutoCad, Google Earth and other formats.
+From there you can either [export](https://github.com/lz1asl/CaveSurvey/wiki/Data-Export) directly in Microsoft Excel or use the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) for Therion, AutoCad, Google Earth and other formats.
 
 ![Excel](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ExcelExport.png) |
 ![OpensTopo](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/OpensTopo.png)
 
 All exported files are located under your project's folder and there is also a handy shortcut to browse them if you have compatible files manager installed. 
 
-The project files will be located on the SD card if you have one. There is bigger probability that your SD card might survive if you drop your device. To further minimize the risk of losing a lot of data enable the automated backups from the Settings screen. It will export your active project to the SD card every five minutes.
+The project files will be located on the SD card if you have one. There is bigger probability that your SD card might survive if you drop your device. To further minimize the risk of losing a lot of data enable the automated backups from the Settings screen. It will export your active project to the SD card every five minutes if there are changes.
 
 
 Get in Touch and Resolving Problems
