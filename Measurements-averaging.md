@@ -8,9 +8,9 @@ In CaveSurvey we try to mitigate this with:
 The latter has the following logic:
  - One is given a configurable amount of time to steady point to the target. The current value(s) and accuracy are displayed.
  - Once the time is over either the last or averaged value can be used. Usually the value is 'jumping' a bit and the last measurement might not be the best one.
- - One can enable averaging and configurable number of measurements. At the end of the heading time there are already measurements collected. The average value and deviation are computed and displayed (e.g. 123.45 ±0.05 out of 10 values). Next measurements are allowed only if the deviation value is getting smaller (more values in the 'same' direction) and are replacing oldest ones.
- - Once the deviation becomes steady or starts growing the set of measurements is fixed. Next step is noise filtering. Up to 20% of the values having biggest deviations from the average are removed.
- - The average of the measurements left is calculated again and used as a final value
+ - One can enable averaging and configurable number of measurements. At the end of the heading time there are already measurements collected. The average value and standard deviation are computed and displayed (e.g. 123.45 ±0.05 out of 10 values). Next measurements are allowed only if the deviation value is getting smaller (more values in the 'same' direction) and are replacing oldest ones.
+ - Once the deviation becomes steady or starts growing the set of measurements is fixed. Next step is noise filtering. Up to 20% of the values having biggest distance from the average are removed.
+ - The average over the measurements left is calculated again and used as a final value
 
 
 **Under development and testing**, please comment on the approach.
