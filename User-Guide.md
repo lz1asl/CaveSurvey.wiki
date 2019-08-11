@@ -33,14 +33,14 @@ Android sensors greatly vary from device to device but can be used to read azimu
 
 Note that the sensor settings are global for the application:
 
-![Sensors](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInSensors.jpg)
+![Sensors](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInSensors.png)
 
 Furthermore you can play with the sensors on your device and decide which of them works for you.
 ![Sensors test](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInSensorsTest.jpg)
 
 Once configured you can use them to read data simultaneously:
 
-![Read Azimuth](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInCompassClino.jpg)
+![Read Azimuth](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInCompassClino.png)
 
 or independent:
 
