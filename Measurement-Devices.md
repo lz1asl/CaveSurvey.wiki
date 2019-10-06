@@ -38,4 +38,5 @@ The list is probably longer. Please contact us if you have another device and yo
  - The device need to be paired first, only one device is active at a time
  - Consult the device details page (above) for details
  - Open again the Devices Screen (reconnects to the last device) 
- - Restart both devices (or Airplane Mode on/off)
+ - Restart both devices network layer (Airplane Mode on/off, Bluetooth enabled/disabled)
+ - Restart CaveSurvey and the measurement device
