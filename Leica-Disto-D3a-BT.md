@@ -25,6 +25,7 @@ Usage
 -----
 
  - Plain or inclination (lower right button) mode
- - Distance or distance + inclination over Bluetooth.
+ - Distance or distance + inclination over Bluetooth
+ - Select field, perform measurement and press the blue Bluetooth button to transfer it
 
 UNDER TESTING
