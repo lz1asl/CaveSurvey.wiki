@@ -14,22 +14,22 @@ User Guide
 About
 =====
 
-CaveSurvey helps you collect surveying data underground with your Android 2.1+ device. If you are lazy a demo video is available [here](https://vimeo.com/115570548) and a presentations [here](https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png). If you are not - let's start.
+CaveSurvey helps you collect surveying data underground with your Android 2.1+ device. A demo video is available [here](https://vimeo.com/115570548) and presentations [here](https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png).
 
 
 Preparation
 ===========
 
-CaveSurvey uses the classic survey approach with consecutive legs and measurement stations. All you need to do is to perform the measurements and fill them in. Depending of the measurement devices you have you can either:
+CaveSurvey uses the classic survey approach with consecutive legs and measurement stations. All you need to do is to perform the measurements and fill them in. Depending on the measurement devices you can either:
  * Enter data manually with the keyboard
  * Leverage the build-in sensors
  * Leverage Bluetooth enabled [devices](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices)
 
-For manual data entry there is nothing to prepare or configure. Take your tape and geological compass and just record the measurements with the keyboard instead on paper. All the data will be in sync, ready to preview and export.
+For manual data entry there is nothing to prepare or configure. Take your tape and geological compass and just record the measurements with the keyboard (no need to use paper). All the data will be in sync, ready to preview and export.
 
 ![Manual data entry](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ManualDataInput.png)
 
-Android sensors greatly vary from device to device but can be used to read azimuth and inclination with some precaution (especially orientation). With CaveSurvey one can select the orientation sensor, independent or simultaneous reading and targeting time. When the targeting time is over the current or averaged sensor value can be used. [Averaging](https://github.com/lz1asl/CaveSurvey/wiki/Measurements-averaging) is based on a configurable number of readings within the 'same' direction.
+Android sensors greatly vary from device to device but can be used to read azimuth and inclination. Please keep in mind possible low precision especially regarding orientation. You can select the orientation sensor, independent or simultaneous reading and targeting time. When the targeting time is over, the current or the averaged sensor value will be automatically populated. [Averaging](https://github.com/lz1asl/CaveSurvey/wiki/Measurements-averaging) is based on a configurable number of readings within the 'same' direction.
 
 Note that the sensor settings are global for the application:
 
