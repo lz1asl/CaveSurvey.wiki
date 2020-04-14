@@ -52,7 +52,7 @@ Measurements can be read from supported [devices](https://github.com/lz1asl/Cave
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.jpg) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
 
-Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple names to avoid later problems. Survey can also be created from existing Excel file (see below).
+Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple survey names to avoid later problems. Survey can also be imported from an existing Excel file (see below).
 
 ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewSurvey.png) |
 ![Update Input Devices](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Stats_UpdateInputSource.png)
@@ -61,15 +61,15 @@ Now you are ready to create a survey project. Note you can change the input devi
 Legs
 ====
 
-Once withing a survey project let's start adding data.
+Once a survey project is created, try adding data.
 
 ![Add](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Add.png)
 
-Note each action is performed for the current leg, so there is an option to change it. Each leg can be followed by another leg (A0->A1->A2), we can start another gallery (A, B, C ...) or we can split it adding intermediate stations.
+Note each action is performed for the current leg, so there is an option to change it. Each leg can be followed by another one (A0->A1->A2), you can start another gallery (A, B, C ...) or you can split it adding intermediate stations.
 
 ![Add Middle](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddMiddlePoint.png)
 
-The legs are visualized in a table, last column presenting a hint about the extra attributes (e.g. photos, drawings, notes, vectors, gps locations ...).
+The legs are visualized in a table, the last column of which shows extra attributes of the leg (e.g. photos, drawings, notes, vectors, gps locations ...).
 
 ![Table](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Table.png)
 
@@ -77,24 +77,24 @@ The legs are visualized in a table, last column presenting a hint about the extr
 Stations
 ========
 
-The required station attributes are length and azimuth. First select a field and then if configured and present you can use :
- * your Bluetooth device for all "distance" fields
- * either Bluetooth device or build-in sensor for all "angle" fields
+The minimum station attributes are length and azimuth (for horizontal galleries). First, select a field and then, if present and configured, instead of manual typing you can use:
+ * your Bluetooth device for all distance related fields
+ * either Bluetooth device or build-in sensor for all angle related fields
 
-If there is a value already present in the field press twice. The result will be populated in the selected field(s).
+If there is a value already present in the field, press twice to update it. Perform the measurement and the result will be populated in the selected field(s).
 
-For the build-in sensors point to the target and hold still for 3 seconds, keep in mind the precision displayed.
+To use the build-in sensors point to the target and hold still for 3 seconds, keeping in mind the precision displayed.
 
 There is much more that can be added:
 
 ![Point](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Point.png) |
 ![PointActions](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/PointActions.png)
 
-Beside the usual up/down/left/right you can also :
+Beside the usual up/down/left/right distances for each station you can also:
  * Add a free text note
- * Take photos, each photo is associated with the current station
- * Add simple sketch, also associated with the station
- * Add GPS location at any entrance station, stored in WGS84 decimal degrees with altitude and accuracy reported
+ * Take photos
+ * Add simple sketches
+ * Add GPS location at any entrance station, stored WGS84 Lat/Lon decimal degrees with altitude and current accuracy
  * Add measurements in any direction (vectors)
  * Reverse a leg in case you measure back and forth from a station
  * Delete the last leg of a gallery
@@ -108,13 +108,13 @@ Once you are ready adding or editing a station you have to save it for the chang
 Map
 ===
 
-We have created simple 2D map to let you do on-site error checking.
+We have created simple 2D map in plan and section to let you do on-site error checking.
 
 ![Map Plan](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/MapPlan.png) |
 ![Map Section](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/MapSection.png)
 
-It is not perfect but we have tried to :
- - visualize the legs, stations, side measurements, vectors
+It is simple but we have tried to:
+ - visualize the legs, stations, side measurements and vectors
  - use the same gallery colors and station names as in the table
  - allow plan/section switch
  - allow zoom and translation
@@ -139,7 +139,7 @@ From there you can either [export](https://github.com/lz1asl/CaveSurvey/wiki/Dat
 
 All exported files are located under your project's folder and there is also a handy shortcut to browse them if you have compatible files manager installed. 
 
-The project files will be located on the SD card if you have one. There is bigger probability that your SD card might survive if you drop your device. To further minimize the risk of losing a lot of data enable the automated backups from the Settings screen. It will export your active project to the SD card every five minutes if there are changes.
+The project files will be located on the SD card if you have one. There is bigger probability that your SD card might survive if you drop your device. To further minimize the risk of losing a lot of data, enable the automated backups from the Settings screen. It will export your active project to the SD card every five minutes if there are changes.
 
 
 Get in Touch and Resolving Problems
@@ -147,7 +147,7 @@ Get in Touch and Resolving Problems
 
 We will be happy to get feedback and new ideas. Use our email cave.survey.project@gmail.com and project site https://github.com/lz1asl/CaveSurvey to contact us.
 
-Furthermore if you experience any error please report it:
+Furthermore, if you experience any error please report it:
  * Go under Settings and switch the error reporting mode on
  * Repeat the action that failed
  * Go back to Settings and switch off the error reporting mode
