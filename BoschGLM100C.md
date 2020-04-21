@@ -16,5 +16,5 @@ Usage
 -----
 
  - Configure distance and inclination over Bluetooth
- - Device should be in single measurement mode (auto configured on connect)
+ - The device should be in single measurement mode (auto configured when connected)
  - Readings will be populated in the active distance and inclination aware cells
