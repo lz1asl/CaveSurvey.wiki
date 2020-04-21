@@ -16,4 +16,4 @@ Usage
 
  - Configure to measure in meters and +/-90 degrees
  - Enable the inclination sensor and pair.
- - If you see an error on the screen while connecting, you may need to connect again in order to use inclination.
+ - If you see an error on the screen while connecting, you may need reconnect in order to use inclination.
