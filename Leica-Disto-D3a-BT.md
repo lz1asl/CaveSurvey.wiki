@@ -1,7 +1,7 @@
 Device
 ------
 
-Leica Disto D3a BT is laser distance meter with 100m range and 45' clino.
+Leica Disto D3a BT is a laser distance meter with 100m range and 45' clinometer.
 
 https://www.google.com/search?q=leica+disto+d3a
 
@@ -9,7 +9,7 @@ https://www.google.com/search?q=leica+disto+d3a
 Protocol
 --------
 
-Protocol is plain text messages over insecure Bluetooth Comm. 31 messages represent distance within 1/10 of mm, 22 values represent inclination within 1/100 of degree. 
+The protocol consists of plain text messages over insecure Bluetooth Comm. `31` messages represent distance within 1/10 of mm. `22` values represent inclination within 1/100 of degree. 
 
 Example:
 ~~~
@@ -24,6 +24,6 @@ Example:
 Usage
 -----
 
- - Plain or inclination (lower right button) mode
+ - Plain or inclination mode (use the lower right button)
  - Distance or distance + inclination over Bluetooth
- - Select field, perform measurement and press the blue Bluetooth button to transfer it
+ - Select a field, perform measurement and press the blue Bluetooth button to transfer it
