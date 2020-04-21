@@ -16,5 +16,5 @@ Usage
 -----
 
  - Configure distance over Bluetooth
- - Device should be in single measurement mode
+ - The device should be in single measurement mode
  - Readings will be populated in the active distance aware cell
