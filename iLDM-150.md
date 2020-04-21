@@ -1,7 +1,7 @@
 Device
 ------
 
-Cheap device with 70m range and +/-65' clinometer. Precision of 1.5mm for the distance and 0.5' from the clinometer
+Cheap device with 70m range and +/-65' clinometer. Precision of 1.5mm for the distance and 0.5' from the clinometer.
 
 http://www.cem-instruments.in/product.php?pname=iLDM-150
 
@@ -12,9 +12,9 @@ http://www.cem-instruments.in/product.php?pname=iLDM-150
 Usage
 -----------------------
 To use with CaveSurvey:
- - Configure to work in meters and degrees, distance and inclination to come over Bluetooth.
+ - Configure to work in meters and degrees, distance and inclination over Bluetooth.
  - For distance select a cell and press the measurement button on the device twice. 
- - For inclination switch to the "inclination" mode and select the inclination cell, you should see measurements updated in real time; press a key to fix the current value
+ - For inclination switch to the "inclination" mode and select the inclination cell. You should see the measurements updated in real time. Press a key to fix the current value.
 
 
 
@@ -23,17 +23,17 @@ iLDM Bluetooth Protocol
 
 Note, only a subset of the protocol will be used for this project.
 
-Establish connection:
+To establish connection:
 - Discover the device
 - Cancel the discovery
 - Get BluetoothSocket as a client calling createInsecureRfcommSocketToServiceRecord to 00001101-0000-1000-8000-00805F9B34FB (see http://developer.android.com/reference/android/bluetooth/BluetoothDevice.html - createInsecureRfcommSocketToServiceRecord(UUID))
 
 
-Sending a message:
-- Prepare command as a hexadecimal String and encode to byte array - "D5 F0 " + command + " 0D" (spaces only for visibility), where command codes vary from "E0" to "EF"
+To send a message:
+- Prepare command as a hexadecimal String and encode to byte array: "D5 F0 " + command + " 0D" (spaces were used for clarity), where command codes vary from "E0" to "EF"
 - Write to the BluetoothSocket.getOutputStream()
 
-Handle response:
+To handle the response:
 - Thread to retry reading in a byte buffer
 - Messages are 25b long
 - Starting "-43" bytes are removed
