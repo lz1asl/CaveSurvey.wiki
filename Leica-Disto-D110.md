@@ -9,7 +9,7 @@ https://lasers.leica-geosystems.com/d110-0
 Protocol
 --------
 
-Bluetooth LE device required.
+Bluetooth LE device is required.
 
 
 Usage
