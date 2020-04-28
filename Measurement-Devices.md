@@ -26,17 +26,17 @@ The list is probably longer. Please contact us if you have another device and yo
 
 ## General usage
  - Older devices use COM, newer(Android 4.3+) LE profile Bluetooth connection
- - Depending on the device you might get any of distance/inclination/azimuth at once or a combination.
+ - Depending on the device you might get any of distance/inclination/azimuth at once or a combination
  - Those with unusable (or not automatically set) default settings need to be configured to work with a single measurement mode in meters and degrees
  - The survey units should be configured accordingly
- - First select measurement target (e.g. Up cell) and then trigger the measurement device. 
- - If multiple values (e.g. distance + clino or/and azimuth) are received, they are applied to the current leg/vector.
- - Rest of the measurements can be populated manually or with the build-in sensors.
+ - First, select measurement target (e.g. Up cell) and then trigger the measurement device 
+ - If multiple values (e.g. distance + clino or/and azimuth) are received, they are applied to the current leg/vector
+ - The rest of the measurements can be populated manually or with the build-in sensors
 
 ## Troubleshooting Tips
  - Verify that your device supports the needed Bluetooth profile
- - The device need to be paired first, only one device is active at a time
+ - The device need to be paired first; only one device is active at a time
  - Consult the device details page (above) for device specific details
- - Open again the Devices Screen (it will reconnect to the last device used) 
+ - Open again the Devices Screen (it will try to reconnect to the last device used) 
  - Restart both devices' network layer (Airplane mode on/off, Bluetooth enabled/disabled)
  - Restart CaveSurvey and the measurement device
