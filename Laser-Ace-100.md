@@ -1,7 +1,7 @@
 Device
 ------
 
-GIS rangefinder device with ocular. Works also in environment with magnetic noise. Each shot gives all 3 distance/angle/declination measurements. Range up to 600m.
+GIS rangefinder device with ocular. Works also in environment with magnetic noise. Each shot gives all 3 distance/angle/declination measurements. The range is up to 600m.
 
 https://www.trimble.com/mappingGIS/laserace1000.aspx or [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/LaserAce1000_UserGde_v1RevD.pdf).
 
@@ -9,7 +9,7 @@ https://www.trimble.com/mappingGIS/laserace1000.aspx or [here](https://github.co
 Protocol
 --------
 
-Protocol is plain text NMEA, each message may contain distance, angle and inclination.
+Protocol is plain text NMEA where each message may contain distance, angle and inclination.
 
 Example:
 ~~~
@@ -22,12 +22,12 @@ $PTNLA,HV,1.62,M,351.5,D,8.45,D,1.64,M*48
 ~~~
 See https://www.trimble.com/mappingGIS/laserace1000.aspx, http://www.hhhh.org/wiml/proj/nmeaxor.html
 
-Bluetooth is com based and passive, messages are broadcasted to paired devices.
+Bluetooth is COM based and passive, messages are broadcasted to paired devices.
 
 
 
 Usage
 -----
 
- - Configure to work in meters and degrees
- - All measurement types over Bluetooth.
+ - Configure the survey project in meters and degrees
+ - All measurement types over Bluetooth
