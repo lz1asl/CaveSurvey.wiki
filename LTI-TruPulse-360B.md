@@ -1,7 +1,7 @@
 Device
 ------
 
-Laser Technology Inc TruPulse 360B is optical device that provices distance, clino and compass. Range up to 2 kilometers.
+Laser Technology Inc TruPulse 360B is optical device that provides distance, clino and compass measurement. The range is up to 2 kilometers.
 
 http://www.lasertech.com/TruPulse-360-Rangefinder.aspx or [here] (https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices/LTI%20TruPulse%20360_English.2.pdf)
 
@@ -9,7 +9,7 @@ http://www.lasertech.com/TruPulse-360-Rangefinder.aspx or [here] (https://github
 Protocol
 --------
 
-Protocol is plain text NMEA, each message may contain distance, angle and inclination. Once paired measurements are streamed over Bluetooth.
+Protocol is plain text NMEA where each message may contain distance, angle and inclination. Once paired measurements are streamed over Bluetooth.
 
 Example:
 ~~~
@@ -22,5 +22,5 @@ $PLTIT,HV,,,153.50,D,-8.10,D,,*41
 Usage
 -----
 
- - Configure to work with meters and degrees
- - All measurement types over Bluetooth.
+ - Configure the survey project with meters and degrees
+ - All measurement types over Bluetooth
