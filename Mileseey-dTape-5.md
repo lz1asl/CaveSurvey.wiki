@@ -1,7 +1,7 @@
 Device
 ------
 
-Cheap chinese laser distance meter with +/-90' clinometer. Can read up to 40 meters and cost about 35Euro with shipping.
+Cheap Chinese laser distance meter with +/-90' clinometer. Can read up to 40 meters and cost about €35, shipping included.
 
 [Search](http://www.google.com/search?q=mileseey+dtape+5t) google as their site is not up to date.
 
@@ -12,6 +12,6 @@ Bluetooth LE, where only the distance is available. Clinometer readings are avai
 Usage
 -----
 
- - Configure to measure in meters and turn Bluetooth on.
+ - Configure the survey project in meters and turn Bluetooth on
  - Configure distance over Bluetooth
- - New distance readings will appear in the active distance aware cells.
+ - New distance readings will appear in the active distance aware cells
