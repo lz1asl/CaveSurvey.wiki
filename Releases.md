@@ -2,13 +2,13 @@
 ## Download
 
 * Official release at [Google Play](https://play.google.com/store/apps/details?id=com.astoev.cave.survey)
-* ~~[Latest](https://razhodki.ci.cloudbees.com/job/CaveSurvey/lastSuccessfulBuild/artifact/build/outputs/apk/CaveSurvey-defaultFlavor-release.apk) beta build~~
+* [Latest](https://github.com/lz1asl/CaveSurvey/actions) beta build
 
 
 
 ## Release History
 
-_**Page left for historical reasons only. Newer releases are available at the [Releases](https://github.com/lz1asl/CaveSurvey/releases) section.**_
+_**Please find information about releases prior 1.40 below. Current releases are available [here](https://github.com/lz1asl/CaveSurvey/releases).**_
 
 
 
