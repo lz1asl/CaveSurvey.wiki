@@ -128,11 +128,14 @@ We keep the grid and the scale if you decide to add some annotations over the ma
 Data And Export
 ===============
 
-There are some statistics on the Data page:
+Data processing starts with some statistics on the Data page:
 
 ![Stats](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/DataStats.png)
 
-From there you can either [export](https://github.com/lz1asl/CaveSurvey/wiki/Data-Export) directly in Microsoft Excel or use the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) for Therion, AutoCad, Google Earth and other formats.
+From there you can [export](https://github.com/lz1asl/CaveSurvey/wiki/Data-Export):
+ * to Microsoft Excel
+ * with the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) to Therion, AutoCad, Google Earth and other formats
+ * to [Visual Topo](http://vtopo.free.fr/) and later on a Desktop visualize, process and further export to AutoDesk, PCX5, GPX, KML, SHP and SVG.
 
 ![Excel](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ExcelExport.png) |
 ![OpensTopo](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/OpensTopo.png)
