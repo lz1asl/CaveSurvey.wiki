@@ -8,6 +8,7 @@ User Guide
  * [Stations](#stations)
 * [Map](#map)
 * [Data and Export](#data-and-export)
+* [Language](#language)
 * [Get in Touch and Resolving Problems](#get-in-touch-and-resolving-problems)
  
 
@@ -144,6 +145,10 @@ All exported files are located under your project's folder and there is also a h
 
 The project files will be located on the SD card if you have one. There is bigger probability that your SD card might survive if you drop your device. To further minimize the risk of losing a lot of data, enable the automated backups from the Settings screen. It will export your active project to the SD card every five minutes if there are changes.
 
+Language
+======
+
+CaveSurvey is translated in English, Bulgarian, Chinese and Russian, see [Translations](https://github.com/lz1asl/CaveSurvey/wiki/Translations)
 
 Get in Touch and Resolving Problems
 ===================================
