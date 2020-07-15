@@ -148,7 +148,7 @@ The project files will be located on the SD card if you have one. There is bigge
 Language
 ======
 
-CaveSurvey is translated in English, Bulgarian, Chinese and Russian, see [Translations](https://github.com/lz1asl/CaveSurvey/wiki/Translations)
+CaveSurvey is translated in English, Bulgarian, Chinese, Russian and Greek, see [Translations](https://github.com/lz1asl/CaveSurvey/wiki/Translations)
 
 Get in Touch and Resolving Problems
 ===================================
