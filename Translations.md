@@ -6,6 +6,7 @@ CaveSurvey is translated into:
 * Simplified Chinese (thanks to Amy Lee)
 * Russian (thanks to Vanyo Gyorev and [Bulgarian Caving Society](https://bgcave.org/))
 * Greek (thanks to Lambros Makrostergios)
+* Polish (thanks to Marek)
 
 Language is changed from the main menu Settings -> Language
 
