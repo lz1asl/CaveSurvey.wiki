@@ -54,7 +54,10 @@ Measurements can be read from supported [devices](https://github.com/lz1asl/Cave
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.jpg) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
 
-Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported. Please use simple survey names to avoid later problems. Survey can also be imported from an existing Excel file (see below).
+Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported.
+Note about using [feets](https://github.com/lz1asl/CaveSurvey/issues/157).
+
+Please use simple survey names to avoid later problems. Survey can also be imported from an existing Excel file (see below).
 
 ![New Project](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/NewSurvey.png) |
 ![Update Input Devices](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Stats_UpdateInputSource.png)
