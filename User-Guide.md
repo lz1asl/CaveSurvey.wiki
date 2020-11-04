@@ -159,12 +159,5 @@ Get in Touch and Resolving Problems
 
 We will be happy to get feedback and new ideas. Use our email cave.survey.project@gmail.com and project site https://github.com/lz1asl/CaveSurvey to contact us.
 
-Furthermore, if you experience any error please report it:
- * Go under Settings and switch the error reporting mode on
- * Repeat the action that failed
- * Go back to Settings and switch off the error reporting mode
- * Shortly describe what's wrong in the dialog
- * Logs from the error will be sent to us for analysis
-
 
 Good luck surveying!
