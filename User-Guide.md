@@ -139,7 +139,7 @@ Data processing starts with some statistics on the Data page:
 
 From there you can [export](https://github.com/lz1asl/CaveSurvey/wiki/Data-Export):
  * to Microsoft Excel
- * with the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) to Therion, AutoCad, Google Earth and other formats
+ * with the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) to Therion, AutoCad, Google Earth and other formats. Note there are currently some unresolved [issues](https://github.com/lz1asl/CaveSurvey/issues?q=+label%3Aopenstopo+)
  * to [Visual Topo](http://vtopo.free.fr/) and later on a Desktop visualize, process and further export to AutoDesk, PCX5, GPX, KML, SHP and SVG.
 
 ![Excel](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ExcelExport.png) |
