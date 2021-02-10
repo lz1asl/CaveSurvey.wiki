@@ -1,0 +1,29 @@
+Device
+------
+
+Custom board developed by Kris Fausnight featuring redundant azimuth and inclination sensors, easy calibration, continuous measurements and more, packed in a tough case.
+
+![top](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/top.jpg)
+![back](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/back.jpg)
+![laser](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/laser.jpg)
+![readings](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/readings.jpg)
+![menu](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/menu.jpg)
+![calibraiton](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/calibraiton.jpg)
+
+TODO: more device details.
+
+
+
+
+
+Protocol
+--------
+
+Documented BLE [specification](https://github.com/lz1asl/CaveSurvey/blob/brick4/doc/devices/BRICK4/BRIC4%20Bluetooth%20Protocol%20revD.pdf).
+
+
+Usage
+-----
+
+ - Configure distance azimuth and inclination over Bluetooth
+ - Readings will be populated automatically in the active cells
