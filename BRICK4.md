@@ -10,6 +10,8 @@ Custom board developed by Kris Fausnight featuring redundant azimuth and inclina
 ![menu](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/menu.jpg)
 ![calibraiton](https://github.com/lz1asl/CaveSurvey/raw/brick4/doc/devices/BRICK4/img/calibraiton.jpg)
 
+[OpenSource](https://github.com/kfausnight/BRIC4_v1)
+
 TODO: more device details.
 
 
