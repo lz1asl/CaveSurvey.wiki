@@ -21,7 +21,7 @@ TODO: more device details.
 Protocol
 --------
 
-Documented BLE [specification](https://github.com/lz1asl/CaveSurvey/blob/brick4/doc/devices/BRICK4/BRIC4%20Bluetooth%20Protocol%20revD.pdf).
+BLE [specification](https://github.com/lz1asl/CaveSurvey/blob/brick4/doc/devices/BRICK4/BRIC4%20Bluetooth%20Protocol%20revD.pdf).
 
 
 Usage
