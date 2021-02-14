@@ -4,8 +4,8 @@ User Guide
 * [About](#about)
 * [Preparation](#preparation)
 * Data Collection
- * [Legs](#legs)
- * [Stations](#stations)
+  * [Legs](#legs)
+  * [Stations](#stations)
 * [Map](#map)
 * [Data and Export](#data-and-export)
 * [Language](#language)
