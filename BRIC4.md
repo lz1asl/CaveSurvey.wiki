@@ -29,3 +29,4 @@ Usage
 
  - Configure distance azimuth and inclination over Bluetooth
  - Readings will be populated automatically in the active cells
+ - For easier vectors configure either 'Save on receive' or 'Scan' mode
