@@ -105,7 +105,7 @@ Beside the usual up/down/left/right distances for each station you can also:
  * Add GPS location at any entrance station, stored WGS84 Lat/Lon decimal degrees with altitude and current accuracy
  * Add measurements in any direction (vectors). For easier collection of multiple vectors since v1.51 there are 3 modes:
    * Single
-   * Save on receive (same as Save + New when last component is received)
+   * Save on receive (same as "Save + New" button when last component is received; can be used to load multiple shots for the station from DistoX)
    * Scan (turns the Bluetooth device into scanning mode if available(BRIC4))
 
   ![Vector](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddVector.png)
