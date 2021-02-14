@@ -99,14 +99,23 @@ Beside the usual up/down/left/right distances for each station you can also:
  * Add a free text note
  * Take photos
  * Add simple sketches
+
+  ![Drawing](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Drawing.png)
+
  * Add GPS location at any entrance station, stored WGS84 Lat/Lon decimal degrees with altitude and current accuracy
- * Add measurements in any direction (vectors)
+ * Add measurements in any direction (vectors). For easier collection of multiple vectors since v1.51 there are 3 modes:
+   * Single
+   * Save on receive (same as Save + New when last component is received)
+   * Scan (turns the Bluetooth device into scanning mode if available(BRIC4))
+
+  ![Vector](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddVector.png)
+
  * Reverse a leg in case you measure back and forth from a station
+
+  ![Reverse](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/LegReverse.png)
+
  * Delete the last leg of a gallery
 
-![Drawing](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/Drawing.png) |
-![Vector](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/AddVector.png) |
-![Reverse](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/LegReverse.png)
 
 Once you are ready adding or editing a station you have to save it for the changes to take place.
 
