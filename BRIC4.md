@@ -28,5 +28,6 @@ Usage
 -----
 
  - Configure distance azimuth and inclination over Bluetooth
- - Readings will be populated automatically in the active cells
- - For easier vectors configure either 'Save on receive' or 'Scan' mode
+ - Select distance aware cell to turn the laser on (ready for measurement)
+ - Press the BRIC button to measure and send to CaveSurvey in the current cell
+ - Vectors reading mode 'Save on receive'(trigger manually) or 'Scan'(auto start/stop for the 'Add vectors' screen) saves each measurement as a vector from the current station
