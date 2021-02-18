@@ -1,7 +1,8 @@
 Device
 ------
 
-Custom board developed by Kris Fausnight featuring redundant azimuth and inclination sensors, easy calibration, continuous measurements and more, packed in a tough case.
+Custom board developed by Kris Fausnight featuring redundant azimuth and inclination sensors, easy calibration, continuous measurements and more, packed in a tough case. 
+8GB internal memory for millions of measurements that can be accessed as USB device.
 
 ![top](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/top.jpg)
 ![back](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/back.jpg)
@@ -27,7 +28,7 @@ BLE [specification](https://github.com/lz1asl/CaveSurvey/blob/master/doc/devices
 Usage
 -----
 
- - Configure distance azimuth and inclination over Bluetooth
+ - Configure distance, azimuth and inclination over Bluetooth
  - Select distance aware cell to turn the laser on (ready for measurement)
  - Press the BRIC button to measure and send to CaveSurvey in the current cell
  - Vectors reading mode 'Save on receive'(trigger manually) or 'Scan'(auto start/stop for the 'Add vectors' screen) saves each measurement as a vector from the current station
