@@ -1,21 +1,35 @@
 Device
 ------
 
-Custom board developed by Kris Fausnight featuring redundant azimuth and inclination sensors, easy calibration, continuous measurements and more, packed in a tough case. 
-8GB internal memory for millions of measurements that can be accessed as USB device.
-
-![top](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/top.jpg)
-![back](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/back.jpg)
-![laser](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/laser.jpg)
-![readings](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/readings.jpg)
-![menu](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/menu.jpg)
-![calibraiton](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/calibraiton.jpg)
+Custom board developed by Kris Fausnight :
+ - High precision: Inclination<0.1 deg, Azimuth<0.2 deg, Distance<3mm
+ - Waterproof, shock-proof
+ - Integrated calibration algorithm, procedure takes <10 minutes
+ - Loop closure test
+ - Bluetooth, SD storage, USB charging
+ - Redundant sensors allow error checking. Detects magnetic gradients caused by glasses, watches, rings etc. and alerts user. Will catch sensor malfunctions and drift.
 
 [OpenSource](https://github.com/kfausnight/BRIC4_v1)
 
-TODO: more device details.
 
 
+Top:
+![top](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/top.jpg)
+
+Back:
+![back](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/back.jpg)
+
+Laser:
+![laser](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/laser.jpg)
+
+List of readings:
+![readings](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/readings.jpg)
+
+Main menu:
+![menu](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/menu.jpg)
+
+Calibraiton menu:
+![calibraiton](https://github.com/lz1asl/CaveSurvey/raw/master/doc/devices/BRIC4/img/calibraiton.jpg)
 
 
 
