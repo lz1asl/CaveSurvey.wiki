@@ -11,6 +11,8 @@ Custom board developed by Kris Fausnight :
 
 [OpenSource](https://github.com/kfausnight/BRIC4_v1)
 
+[Buy](https://www.caveexploration.org/gear/bric4)
+
 
 
 Top:
