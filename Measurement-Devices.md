@@ -21,7 +21,6 @@ One of the goals of CaveSurvey is to let you collect data with the devices you a
 | Mileseey | [dTape 5t](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-dTape-5), [P7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-P7), [T7](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-T7) and [M120](https://github.com/lz1asl/CaveSurvey/wiki/Mileseey-M120) | Distance meters with offline clinometer |
 | Stanley | [TLM99s](https://github.com/lz1asl/CaveSurvey/wiki/Stanley-TLM99s) | Laser distance meter with simple design |
 | Suaoki | [P7](https://github.com/lz1asl/CaveSurvey/wiki/Suaoki-P7) | Laser distance meter with offline clino |
-| CEM | [iLDM-150](https://github.com/lz1asl/CaveSurvey/wiki/iLDM-150) | Distance meter with built-in clinometer |
 | Team Poseidon LLC | [BRIC4](https://github.com/lz1asl/CaveSurvey/wiki/BRIC4) | Modern cave surveying device with scanning mode|
 | Trimble | [LaserAce 1000](https://github.com/lz1asl/CaveSurvey/wiki/Laser-Ace-100) | GIS rangefinder with compass and clinometer|
 
