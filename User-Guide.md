@@ -3,6 +3,7 @@ User Guide
 
 * [About](#about)
 * [Preparation](#preparation)
+* [Installation](#installation)
 * Data Collection
   * [Legs](#legs)
   * [Stations](#stations)
@@ -17,7 +18,15 @@ About
 
 CaveSurvey helps you collect surveying data underground with your Android device. A demo video is available [here](https://vimeo.com/115570548) and presentations [here](https://prezi.com/4p4hlp_gylrm/cavesurvey/) and [here](https://github.com/lz1asl/CaveSurvey/blob/master/doc/CaveSurveyPoster.png).
 
-Current minimal supported Android version is 4.0. If you have older Android 2.1+ device, please use .apk from one of the older releases like [1.43](https://github.com/lz1asl/CaveSurvey/releases/tag/Release_v1.43).
+
+Installation
+============
+
+The easiest way to get CaveSurvey will be at [Google Play](https://play.google.com/store/apps/details?id=com.astoev.cave.survey). [Older builds](https://github.com/lz1asl/CaveSurvey/actions?query=is%3Asuccess%2C+branch%3Amaster) and [Releases history](https://github.com/lz1asl/CaveSurvey/wiki/Releases) are available at the project page.
+
+If you have Android 2.1-4.0 device, please use .apk from one of the older releases like [1.43](https://github.com/lz1asl/CaveSurvey/releases/tag/Release_v1.43).
+
+Note that since v2.0 [Android 11 scoped storage](https://developer.android.com/about/versions/11/privacy/storage) requires the user to manually select writable folder for CaveSurvey. If you are updating, you can select the existing CaveSurvey folder or move you data files to the new home.
 
 Preparation
 ===========
