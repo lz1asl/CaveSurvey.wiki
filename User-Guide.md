@@ -63,6 +63,8 @@ Measurements can be read from supported [devices](https://github.com/lz1asl/Cave
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.jpg) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
 
+From the Measurements configuration screen an offset for Bluetoot received distances can be configured. It is intended to compensate the few extra centimeters caused by device protection case or distantioner. A warning is displayed upon connection with a Bluetooth device if an offset is configured.
+
 Now you are ready to create a survey project. Note you can change the input devices later but changing the units is not yet supported.
 Note about using [feets](https://github.com/lz1asl/CaveSurvey/issues/157).
 
