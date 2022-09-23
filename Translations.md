@@ -9,6 +9,7 @@ CaveSurvey is translated into:
 * Polish (thanks to Marek)
 * Spanish (thanks to Diego)
 * German (thanks to Norbert Hedler)
+* Hungarian (thanks to [kiralyerdo-barlangjai](https://github.com/kiralyerdo-barlangjai))
 
 Language is changed from the main menu Settings -> Language
 
