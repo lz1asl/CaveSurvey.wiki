@@ -17,4 +17,6 @@ Almost the same [protocol](https://github.com/lz1asl/CaveSurvey/blob/master/doc/
 Usage
 -----
 
-Same as [DistoX v1/v2](https://github.com/lz1asl/CaveSurvey/wiki/DistoX#usage)
+Same as [DistoX v1/v2](https://github.com/lz1asl/CaveSurvey/wiki/DistoX#usage).
+
+When active cell is selected in CaveSurvey, the laser of DistoXBLE is turned on.
