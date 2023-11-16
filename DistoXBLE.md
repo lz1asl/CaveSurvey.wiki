@@ -5,7 +5,7 @@ A board, created by Siwei Tian, targeted to replace the [DistoX v2](https://gith
 
 Added after v2.6.
 
-Only handling of data messages is implemented, no calibration is available.
+Only handling of expected data messages is implemented, no calibration is available.
 
 
 Protocol
