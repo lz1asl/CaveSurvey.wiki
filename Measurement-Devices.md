@@ -42,3 +42,5 @@ The list is probably longer. Please contact us if you have another device and yo
  - Open again the Devices Screen (it will try to reconnect to the last device used) 
  - Restart both devices' network layer (Airplane mode on/off, Bluetooth enabled/disabled)
  - Restart CaveSurvey and the measurement device
+ - Enable notifications for better device connection feedback
+ - Check measurement offset settings
