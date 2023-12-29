@@ -58,7 +58,8 @@ or independently:
 ![Read Azimuth](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInCompass.png) +
 ![Read Clino](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BuildInClino.png)
 
-Measurements can be read from supported [devices](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices), configured to work in meters and degrees, and paired. Classic Bluetooth devices require a Bluetooth SPP profile (but will work with older devices) while Bluetooth LE devices require Android 4.3 or higher. You will see them in the list of all available compatible devices and a small system tray icon will notify you about the connection state. Note that some devices can measure only distance while others (like the DistoX, LTI and Trimble) all three vector components needed.
+Measurements can be read from supported [devices](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices), configured to work in meters and degrees, and paired. Classic Bluetooth devices require a Bluetooth SPP profile (but will work with older devices) while Bluetooth LE devices require Android 4.3 or higher. You will see them in the list of all available compatible devices and a small system tray icon will notify you about the connection state. Note that some devices can measure only distance while others (like the DistoX, BRIC, LTI and Trimble) all three vector components needed.
+You can manually enable Notifications permission if your device does not ask you about it. You will be notified on device connection state change.
 
 ![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.jpg) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
