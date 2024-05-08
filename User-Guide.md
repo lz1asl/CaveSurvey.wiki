@@ -61,7 +61,7 @@ or independently:
 Measurements can be read from supported [devices](https://github.com/lz1asl/CaveSurvey/wiki/Measurement-Devices), configured to work in meters and degrees, and paired. Classic Bluetooth devices require a Bluetooth SPP profile (but will work with older devices) while Bluetooth LE devices require Android 4.3 or higher. You will see them in the list of all available compatible devices and a small system tray icon will notify you about the connection state. Note that some devices can measure only distance while others (like the DistoX, BRIC, LTI and Trimble) all three vector components needed.
 You can manually enable Notifications permission if your device does not ask you about it. You will be notified on device connection state change.
 
-![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.jpg) |
+![Pair](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDevicePair.png) |
 ![Device Input](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/BTDeviceInput.jpg)
 
 From the Measurements configuration screen an offset for Bluetoot received distances can be configured. It is intended to compensate the few extra centimeters caused by device protection case or distantioner. A warning is displayed upon connection with a Bluetooth device if an offset is configured.
@@ -168,6 +168,10 @@ From there you can [export](https://github.com/lz1asl/CaveSurvey/wiki/Data-Expor
 ![OpensTopo](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/OpensTopo.png)
 
 All exported files are located under your project's folder and there is also a handy shortcut to browse them if you have compatible files manager installed. 
+
+Survey project files can be directly uploaded to [Grottocenter](https://grottocenter.org/) as one big archive. The user credentials and the cave identifier should be provided for that:
+![Grottocenter](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/GrottoCenter.png) |
+
 
 The project files will be located on the SD card if you have one. There is bigger probability that your SD card might survive if you drop your device. To further minimize the risk of losing a lot of data, enable the automated backups from the Settings screen. It will export your active project to the SD card every five minutes if there are changes.
 
