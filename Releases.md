@@ -1,12 +1,13 @@
 
 ## Download
 
-* Official release at [Google Play](https://play.google.com/store/apps/details?id=com.astoev.cave.survey)
+* ~~Official release at [Google Play](https://play.google.com/store/apps/details?id=com.astoev.cave.survey)~~
 * [Latest](https://github.com/lz1asl/CaveSurvey/actions) beta build
+* Project [Releases](https://github.com/lz1asl/CaveSurvey/releases)
 
 
 
-## Release History
+## Historical releases
 
 _**Please find information about releases prior 1.40 below. Current releases are available [here](https://github.com/lz1asl/CaveSurvey/releases).**_
 
