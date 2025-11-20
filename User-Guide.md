@@ -22,7 +22,7 @@ CaveSurvey helps you collect surveying data underground with your Android device
 Installation
 ============
 
-The easiest way to get CaveSurvey will be from the project [Releases](https://github.com/lz1asl/CaveSurvey/releases) ~~[Google Play](https://play.google.com/store/apps/details?id=com.astoev.cave.survey)~~. [Older builds](https://github.com/lz1asl/CaveSurvey/actions?query=is%3Asuccess%2C+branch%3Amaster) and [Releases history](https://github.com/lz1asl/CaveSurvey/wiki/Releases) are available at the project page.
+The easiest way to get CaveSurvey will be from the project [Releases](https://github.com/lz1asl/CaveSurvey/releases) ~~[Google Play](https://play.google.com/store/apps/details?id=com.astoev.cave.survey)~~ or app like Obtainium that tracks the current repo. [Older builds](https://github.com/lz1asl/CaveSurvey/actions?query=is%3Asuccess%2C+branch%3Amaster) and [Releases history](https://github.com/lz1asl/CaveSurvey/wiki/Releases) are available at the project page.
 
 If you have Android 2.1-4.0 device, please use .apk from one of the older releases like [1.43](https://github.com/lz1asl/CaveSurvey/releases/tag/Release_v1.43).
 
