@@ -162,7 +162,7 @@ From there you can [export](https://github.com/lz1asl/CaveSurvey/wiki/Data-Expor
  * to Microsoft Excel
  * with the embedded [OpensTopo](http://www.openspeleo.org/openspeleo/openstopo.html) to Therion, AutoCad, Google Earth and other formats. Note there are currently some unresolved [issues](https://github.com/lz1asl/CaveSurvey/issues?q=+label%3Aopenstopo+)
  * to [Visual Topo](http://vtopo.free.fr/) and later on a Desktop visualize, process and further export to AutoDesk, PCX5, GPX, KML, SHP and SVG.
- * directly preview collected data in [CaveAR](https://play.google.com/store/apps/details?id=com.pawczak.cavear) in 3D
+ * ~~directly preview collected data in [CaveAR](https://play.google.com/store/apps/details?id=com.pawczak.cavear) in 3D~~
 
 ![Excel](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/ExcelExport.png) |
 ![OpensTopo](https://raw.github.com/lz1asl/CaveSurvey/master/doc/screens/OpensTopo.png)
